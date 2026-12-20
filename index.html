@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TWD Dublagem BR — The Walking Dead da Telltale dublado em PT-BR (projeto de fã)</title>
+<meta name="description" content="Projeto de fã: o Episódio 1 de The Walking Dead: The Telltale Definitive Series dublado em português brasileiro com vozes de IA. Demo grátis v0.1.0 para PC/Steam.">
+<meta property="og:title" content="TWD Dublagem BR — The Walking Dead da Telltale em PT-BR (projeto de fã)">
+<meta property="og:description" content="O jogo nunca teve dublagem em PT-BR... até agora. Demo do Episódio 1 dublada por IA, grátis para PC/Steam.">
+<meta property="og:image" content="thumb.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="avatar.png">
+<style>
+:root{
+  --bg:#0a0a0b; --bg2:#111214; --card:#17181b; --card2:#1e2024;
+  --line:#2a2c31; --txt:#ececec; --muted:#a7a9ae; --dim:#7e8086;
+  --orange:#ff6a00; --orange2:#ff8a1e; --yellow:#ffd400; --red:#d61c20; --green:#3ddc84;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--orange2);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;display:block}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.display{font-family:Impact,"Arial Black","Segoe UI",sans-serif;font-weight:900;letter-spacing:.5px;text-transform:uppercase;line-height:.95}
+h1,h2,h3{margin:0 0 .5em}
+h2.sec{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(30px,4.4vw,50px);letter-spacing:.6px;text-transform:uppercase;line-height:1;margin:0 0 10px}
+.sec-sub{color:var(--muted);margin:0 0 26px;max-width:70ch}
+section{padding:74px 0;position:relative}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--orange2);margin-bottom:14px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--orange)}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;font-family:Impact,"Arial Black",sans-serif;font-size:21px;letter-spacing:1px;color:#fff;text-transform:uppercase;white-space:nowrap}
+.brand img{width:38px;height:38px;border-radius:50%}
+.brand span b{color:var(--orange)}
+.nav-links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav-links a{color:var(--txt);font-size:14px;font-weight:600;padding:8px 10px;border-radius:8px}
+.nav-links a:hover{background:#1c1d21;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:15px;padding:13px 20px;border-radius:12px;border:1px solid transparent;cursor:pointer;transition:transform .12s ease,filter .12s ease;text-align:center;line-height:1.15}
+.btn:hover{transform:translateY(-1px);text-decoration:none;filter:brightness(1.08)}
+.btn-orange{background:linear-gradient(180deg,var(--orange2),var(--orange));color:#120900;box-shadow:0 8px 24px rgba(255,106,0,.28)}
+.btn-ghost{background:#1a1b1f;color:#fff;border-color:#3a3d44}
+.btn-red{background:linear-gradient(180deg,#ff3b3f,#c91418);color:#fff}
+.btn-sm{padding:9px 14px;font-size:13.5px;border-radius:10px}
+.btn-big{padding:16px 26px;font-size:17.5px;border-radius:14px}
+.btn[aria-disabled="true"]{opacity:.55;pointer-events:none;filter:grayscale(.3)}
+
+/* HERO */
+.hero{padding:0;border-bottom:1px solid var(--line);background:#070707}
+.hero-bg{position:relative;min-height:min(78vh,700px);display:flex;align-items:center;background:url(banner.jpg) center 62%/cover no-repeat}
+.hero-bg::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,7,.82) 0%,rgba(7,7,7,.55) 42%,rgba(7,7,7,.92) 100%)}
+.hero-in{position:relative;padding:64px 0 54px;width:100%}
+.hero h1{font-family:Impact,"Arial Black",sans-serif;text-transform:uppercase;font-weight:900;font-size:clamp(38px,6.4vw,82px);line-height:.95;letter-spacing:.5px;margin:14px 0 16px;max-width:15ch;text-shadow:0 6px 30px rgba(0,0,0,.65)}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hero p.lead{font-size:clamp(16px,1.6vw,19.5px);color:#d9dadd;max-width:62ch;margin:0 0 26px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.badge{font-size:12px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:6px 11px;border-radius:999px;border:1px solid #3c3f46;background:rgba(15,15,16,.7);color:#dcdde0}
+.badge.hot{border-color:rgba(255,106,0,.6);color:#ffb066}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 14px}
+.cta-note{font-size:13px;color:var(--muted)}
+
+/* STATS */
+.stats{border-bottom:1px solid var(--line);background:var(--bg2)}
+.stats-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line)}
+.stat{background:var(--bg2);padding:20px 14px;text-align:center}
+.stat b{display:block;font-family:Impact,"Arial Black",sans-serif;font-size:clamp(26px,3.3vw,40px);letter-spacing:.5px;color:var(--orange2);line-height:1}
+.stat span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px;text-transform:uppercase;letter-spacing:.6px;font-weight:700}
+@media(max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr)}.stat:last-child{grid-column:span 2}}
+
+/* CARDS / GRID */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* TEASER */
+.teaser{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:center}
+@media(max-width:860px){.teaser{grid-template-columns:1fr}}
+.audio-box{background:linear-gradient(180deg,#1c1d21,#141518);border:1px solid #34363d;border-radius:18px;padding:22px}
+.audio-box audio{width:100%;margin-top:12px}
+.quote-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.quote-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;color:#dcdde0}
+.quote-list li b{color:var(--orange2);font-weight:800;margin-right:6px}
+.quote-list li small{color:var(--dim);margin-left:6px}
+.note{font-size:13px;color:var(--dim)}
+
+/* DOWNLOAD */
+.dl-card{background:linear-gradient(160deg,#1d1a16,#141416 55%);border:1px solid #3b342c;border-radius:20px;padding:26px;display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+@media(max-width:820px){.dl-card{grid-template-columns:1fr}}
+.file-pill{display:flex;align-items:center;gap:10px;background:#101113;border:1px solid #2c2e34;border-radius:12px;padding:10px 12px;font-size:13.5px;margin:8px 0}
+.file-pill b{font-weight:700}
+.file-pill span{margin-left:auto;color:var(--dim);white-space:nowrap}
+.hash{font-family:Consolas,monospace;font-size:11.5px;color:var(--dim);word-break:break-all;margin-top:10px}
+.mirrors{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mirrors a{font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:10px;padding:7px 11px;background:#15161a;color:#e9e9ea}
+.mirrors a:hover{border-color:#555;text-decoration:none}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:st}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;position:relative}
+.step::before{counter-increment:st;content:counter(st);display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:9px;background:var(--orange);color:#140a00;font-family:Impact,"Arial Black",sans-serif;font-size:20px;margin-bottom:10px}
+.step h3{font-size:16px;margin-bottom:6px}
+.step p{font-size:14px;color:var(--muted);margin:0}
+code,kbd{font-family:Consolas,"Cascadia Mono",monospace;font-size:.9em;background:#0d0e10;border:1px solid #2c2e34;border-radius:6px;padding:1px 6px;color:#ffd9b8;word-break:break-word}
+
+/* CAST */
+.cast-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:1000px){.cast-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.cast-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:430px){.cast-grid{grid-template-columns:1fr}}
+.cast{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.cast b{display:block;font-size:15px;color:#fff}
+.cast span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+
+/* TIMELINE */
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid #33363c;display:grid;gap:18px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-30px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px #2a1607}
+.tl li.done::before{background:var(--green);box-shadow:0 0 0 4px #0f2a1c}
+.tl h3{font-size:16.5px;margin-bottom:3px}
+.tl h3 span{font-family:Consolas,monospace;font-size:13px;color:var(--orange2);margin-right:8px}
+.tl p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* SUPPORT */
+.support{background:linear-gradient(160deg,#241207,#141416 60%);border:1px solid #4a2a10;border-radius:20px;padding:28px}
+.support .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.support ul{color:var(--muted);font-size:14.5px;margin:10px 0 0;padding-left:20px}
+.support .fine{font-size:13px;color:var(--dim);margin-top:16px}
+
+/* FAQ */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:750;padding:15px 0;font-size:15.5px;list-style:none;display:flex;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";color:var(--orange2);font-weight:900;width:14px}
+details[open] summary::before{content:"–"}
+details p{margin:0 0 15px;color:var(--muted);font-size:14.5px}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);background:#070708;padding:34px 0 42px;color:var(--dim);font-size:13px}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start}
+footer a{color:#cfd0d3}
+.foot-links{display:flex;flex-wrap:wrap;gap:14px}
+.announce{background:linear-gradient(90deg,#3a1700,#1a0c02);border-bottom:1px solid #4a2206;font-size:13.5px;padding:8px 0;text-align:center;color:#ffd9b8}
+.announce b{color:#fff}
+@media(max-width:860px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+
+<div class="announce">🎙️ <b>Em breve:</b> demo do Episódio 1 dublada em PT-BR • <a href="#elenco">Conheça as 27 vozes</a> • Projeto de fã com vozes de IA</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="avatar.png" alt="Logo TWD Dublagem BR"><span>TWD <b>DUBLAGEM</b> BR</span></a>
+    <nav class="nav-links" aria-label="Navegação">
+      <a href="#demo">Demo</a>
+      <a href="#baixar">Baixar</a>
+      <a href="#instalar">Instalar</a>
+      <a href="#elenco">Elenco</a>
+      <a href="#changelog">Changelog</a>
+      <a href="#apoiar">Apoiar</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-orange btn-sm" href="#elenco">🎙️ Ver o elenco</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg">
+    <div class="wrap hero-in">
+      <div class="badges">
+        <span class="badge hot">Projeto de fã</span>
+        <span class="badge">Vozes por IA</span>
+        <span class="badge">PC / Steam</span>
+        <span class="badge">Grátis</span>
+      </div>
+      <h1>The Walking Dead da Telltale, <em>agora em PT-BR.</em></h1>
+      <p class="lead">O jogo nunca teve dublagem em português — só legenda. Então o projeto fez: o <b>Episódio 1 (“Um Novo Dia”)</b> inteiro dublado com <b>vozes de IA</b>, <b>2.703 falas</b> e <b>27 vozes</b>. Grátis, com instalação em 2 minutos.</p>
+      <div class="cta-row">
+        <a class="btn btn-ghost btn-big" href="#elenco">🎙️ Elenco de vozes</a>
+        <a class="btn btn-red btn-big" href="#" rel="noopener">▶ Ver no YouTube</a>
+        <a class="btn btn-ghost btn-big" href="#baixar">⬇ Download: em breve</a>
+      </div>
+      <p class="cta-note">Windows · PC/Steam · não oficial · sem afiliação com Telltale/Skybound · <b>lançamento em breve</b></p>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat"><b>2.703</b><span>falas dubladas</span></div>
+    <div class="stat"><b>27</b><span>vozes de IA</span></div>
+    <div class="stat"><b>100%</b><span>do Ep. 01</span></div>
+    <div class="stat"><b>87 MB</b><span>tamanho do mod</span></div>
+    <div class="stat"><b>2 min</b><span>pra instalar</span></div>
+  </div>
+</div>
+
+<!-- DEMO / TEASER -->
+<section id="demo">
+  <div class="wrap">
+    <div class="eyebrow">Demo v0.1.0 — Ep. 101</div>
+    <h2 class="sec">O que vem na demo 🎬</h2>
+    <p class="sec-sub">O Episódio 1 (“Um Novo Dia”) inteiro dublado em PT-BR: 2.703 falas, 27 vozes, cada fala encaixada no tempo e no volume da original. O projeto está em finalização — enquanto o download e os primeiros vídeos não saem, dá uma olhada nas vozes e nas falas mais marcantes.</p>
+    <div class="teaser">
+      <div class="audio-box">
+        <b>📺 Em breve: vídeo de lançamento + download</b>
+        <p class="note" style="margin-top:8px">Segue o canal no YouTube e entra no Discord pra saber primeiro quando a demo sair.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+          <a class="btn btn-red btn-sm" href="#" rel="noopener">▶ Ver no YouTube</a>
+          <a class="btn btn-ghost btn-sm" href="#" rel="noopener">💬 Entrar no Discord</a>
+        </div>
+      </div>
+      <ul class="quote-list">
+        <li><b>Cop</b> “Bem, então vou concluir que você é inocente.”</li>
+        <li><b>Clementine</b> “Tem cheiro de...”</li>
+        <li><b>Duck</b> “Pai! Nós vamos construir uma cerca! Tem um trator e tudo!”</li>
+        <li><b>Glenn</b> “Além do mais, eu sou rápido e conheço Macon.”</li>
+        <li><b>Chet</b> “NÃO COMA A GENTE!!!”</li>
+        <li><b>Hershel</b> “Vocês podem ficar aqui, mas só essa noite. Isso aqui não é pousada.” / “DEEM O FORA DAQUI.”</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BAIXAR -->
+<section id="baixar" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="eyebrow">Download</div>
+    <h2 class="sec">Baixar a demo (em breve)</h2>
+    <p class="sec-sub">O mod é um único arquivo (<code>.ttarch2</code>): substitui só o áudio de voz do Episódio 1. O resto do jogo — e as legendas oficiais em PT-BR — ficam intactos. <b>O download ainda não foi liberado: sai em breve nesta página e no GitHub Releases.</b></p>
+    <div class="dl-card">
+      <div>
+        <h3 style="font-size:21px;margin-bottom:4px">The Walking Dead: Telltale Definitive Series — Dublagem PT-BR (Ep. 01) · v0.1.0</h3>
+        <p class="note" style="margin-bottom:12px">Demo · patch de vozes PT-BR · para PC (Windows/Steam) · lançamento em breve</p>
+        <div class="cta-row" style="margin-top:4px">
+          <span class="btn btn-orange btn-big" aria-disabled="true">🔒 Download em breve</span>
+          <a class="btn btn-ghost btn-big" href="https://github.com/arclann/twd-dublagem-ptbr/releases" rel="noopener">Acompanhar no GitHub Releases</a>
+        </div>
+        <div class="mirrors">
+          <a href="https://github.com/arclann/twd-dublagem-ptbr/issues" rel="noopener">Reportar bug / sugestão</a>
+          <a href="#" rel="noopener">Discord</a>
+          <a href="#instalar">Como vai ser a instalação</a>
+        </div>
+      </div>
+      <div>
+        <div class="file-pill"><b>📦 TWD_PTBR_Demo_Ep101_v0.1.0.zip</b><span>~87 MB</span></div>
+        <div class="file-pill"><b>📄 LEIA-ME.md</b><span>instalação + FAQ</span></div>
+        <div class="file-pill"><b>📜 CHANGELOG.md</b><span>versões</span></div>
+        <div class="file-pill"><b>🎮 WDC_pc_WalkingDead101_voice.ttarch2</b><span>o mod</span></div>
+        <p class="note" style="margin-top:12px">Enquanto o download não sai, segue o canal no YouTube e entra no Discord pra saber primeiro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTALAR -->
+<section id="instalar">
+  <div class="wrap">
+    <div class="eyebrow">Passo a passo</div>
+    <h2 class="sec">Como instalar (2 minutos)</h2>
+    <p class="sec-sub">Só copiar um arquivo. Faça o backup do original antes — é o que garante a volta pro inglês a qualquer momento.</p>
+    <div class="steps">
+      <div class="step"><h3>Feche o jogo</h3><p>Feche o The Walking Dead se estiver aberto.</p></div>
+      <div class="step"><h3>Ache a pasta <code>Archives</code></h3><p>No Steam: clique com o botão direito no jogo → <b>Gerenciar</b> → <b>Procurar arquivos locais</b> → abra a pasta <code>Archives</code>.</p></div>
+      <div class="step"><h3>Faça backup do original</h3><p>Copie <code>WDC_pc_WalkingDead101_voice.ttarch2</code> pra outro lugar (ou renomeie pra <code>...ORIGINAL.ttarch2</code>).</p></div>
+      <div class="step"><h3>Substitua e jogue</h3><p>Copie o <code>WDC_pc_WalkingDead101_voice.ttarch2</code> do zip pra <code>Archives</code>, substituindo o original. Abra o jogo → 1ª temporada → Episódio 1.</p></div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3>🔁 Pra desinstalar (voltar ao inglês)</h3>
+      <p>Apague o arquivo modificado em <code>Archives</code> e renomeie seu backup de volta para <code>WDC_pc_WalkingDead101_voice.ttarch2</code> — ou, no Steam: <b>Propriedades → Arquivos instalados → Verificar integridade dos arquivos do jogo</b>.</p>
+      <h3 style="margin-top:14px">📝 O que está dublado</h3>
+      <p>2.703 falas (todas as que têm texto em PT) · 252 arquivos continuam em inglês: 160 linhas sem fala PT oficial/anotações + ~92 efeitos/grunhidos não-diálogo. Legendas oficiais preservadas. Em ~15 falas bem curtas o texto falado foi levemente adaptado pro tempo/pronúncia (a legenda não muda). <a href="LEIA-ME.md" rel="noopener">Leia o LEIA-ME completo</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ELENCO -->
+<section id="elenco" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="eyebrow">Elenco</div>
+    <h2 class="sec">As 27 vozes do Ep. 01</h2>
+    <p class="sec-sub">Cada personagem ganhou uma voz base da comunidade Fish Audio + uma direção própria (idade, sotaque, tom). Vozes 100% sintéticas, geradas por IA.</p>
+    <div class="cast-grid">
+      <div class="cast"><b>Lee</b><span>voz grave e rasgada — Kratos (Ramon Bomfim)</span></div>
+      <div class="cast"><b>Clementine</b><span>jovem, doce e expressiva — Lola Bunny PT-BR (Raissa Bueno)</span></div>
+      <div class="cast"><b>Kenny</b><span>caipira, fanho e agudo — Arthur Morgan + direção</span></div>
+      <div class="cast"><b>Duck</b><span>menino caipira fanho e elétrico — SIMBA + direção</span></div>
+      <div class="cast"><b>Katjaa</b><span>mãe madura, gentil e calorosa — senhora 50+ + direção</span></div>
+      <div class="cast"><b>Glenn</b><span>jovem nerd, fanho, sotaque asiático marcante — Homem-Aranha Espetacular 2 + direção</span></div>
+      <div class="cast"><b>Carley</b><span>jornalista confiante, voz rouca e sarcástica — Katherine Pierce + direção</span></div>
+      <div class="cast"><b>Doug</b><span>nerd, tímido e simpático — Peter Parker + direção</span></div>
+      <div class="cast"><b>Lilly</b><span>firme e dramática — Feiticeira Escarlate</span></div>
+      <div class="cast"><b>Larry</b><span>rabugento, bruto, grave e rouco — Rambo + direção</span></div>
+      <div class="cast"><b>Shawn</b><span>jovem trabalhador rural, caipira marcante — Seishiro Nagi + direção</span></div>
+      <div class="cast"><b>Hershel</b><span>fazendeiro sábio, firme e caloroso — Walter White + direção</span></div>
+      <div class="cast"><b>Cop</b><span>policial rodoviário falador e simpático — Seu Madruga + direção</span></div>
+      <div class="cast"><b>Mitchell</b><span>policial durão, seco e autoritário — Negan + direção</span></div>
+      <div class="cast"><b>Chet</b><span>jovem trabalhador rural meio bobo e simpático — Olaf + direção</span></div>
+      <div class="cast"><b>Motel Girl</b><span>jovem apavorada e chorando — Ellie Williams PT-BR</span></div>
+      <div class="cast"><b>Diana (mãe da Clem)</b><span>mãe preocupada e natural — Simple (mulher de 30 anos)</span></div>
+      <div class="cast"><b>Woman</b><span>walker do celeiro — Hinata + direção de zumbi</span></div>
+      <div class="cast"><b>Andy</b><span>fazendeiro simpático — Dante (DMC) + direção</span></div>
+      <div class="cast"><b>Mark</b><span>fazendeiro — Toretto + direção</span></div>
+      <div class="cast"><b>Bandit</b><span>bandido ameaçador — Denji + direção</span></div>
+      <div class="cast"><b>Ben</b><span>apavorado em pânico — Subaru + direção</span></div>
+      <div class="cast"><b>David</b><span>homem sofrendo e implorando — Capitão Nascimento + direção</span></div>
+      <div class="cast"><b>Rádio (WABE)</b><span>âncora profissional — William Bonner + direção</span></div>
+      <div class="cast"><b>Alerta de emergência</b><span>locutor oficial de rádio — Voz de Operador de Rádio + direção</span></div>
+      <div class="cast"><b>Rádio da polícia</b><span>despachante rápido e monótono — Voz de Rádio Operador + direção</span></div>
+      <div class="cast"><b>Secretária eletrônica</b><span>voz calma e neutra — Voz Robótica Oficial + direção</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHANGELOG -->
+<section id="changelog">
+  <div class="wrap">
+    <div class="eyebrow">Versionamento</div>
+    <h2 class="sec">Changelog &amp; roadmap</h2>
+    <p class="sec-sub">Cada atualização sai com versão e changelog (GitHub Releases + post fixado no Discord).</p>
+    <ul class="tl">
+      <li class="done"><h3><span>v0.1.0</span>Em breve — DEMO: Ep. 101 “Um Novo Dia”</h3><p>2.703 falas dubladas (100% do Ep. 01), 27 vozes, QA automático por reconhecimento de fala (2.703/2.703 aprovadas), legendas oficiais preservadas. Download em breve — acompanhe no <a href="https://github.com/arclann/twd-dublagem-ptbr/releases" rel="noopener">GitHub Releases</a>.</p></li>
+      <li><h3><span>v0.1.x</span>Correções pontuais</h3><p>Retoques em falas/vozes específicas conforme o feedback da comunidade. Manda a sua no Discord ou nas issues.</p></li>
+      <li><h3><span>v0.2.0</span>Episódio 102 “Grito de Socorro”</h3><p>Próxima demo — só se a v0.1.0 bombar! Participa da votação das novas vozes no Discord.</p></li>
+      <li><h3><span>v1.0.0</span>1ª temporada completa</h3><p>Os 6 episódios, se o projeto continuar de vento em popa.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- APOIO -->
+<section id="apoiar" style="padding-top:0">
+  <div class="wrap">
+    <div class="support">
+      <div class="eyebrow">Apoio opcional</div>
+      <h2 class="sec">Gostou? Ajuda o projeto a continuar 🧡</h2>
+      <p style="color:#e8e8e8;max-width:72ch">O mod é e sempre será <b>gratuito</b>. Se quiser dar uma força opcional, qualquer valor ajuda a cobrir os custos (hospedagem dos arquivos, créditos de IA, tempo e café pra revisar mais de 2.700 falas por episódio).</p>
+      <ul>
+        <li>☕ R$ 25 — um café pro episódio sair mais rápido</li>
+        <li>🎙️ R$ 100 — créditos de IA pros retakes de um episódio</li>
+        <li>💾 R$ 200 — hospedagem/mirrors pra mais um episódio</li>
+      </ul>
+      <div class="row">
+        <a class="btn btn-orange" href="#" rel="noopener">🧡 Ko-fi</a>
+        <a class="btn btn-ghost" href="#" rel="noopener">🇧🇷 Apoia.se</a>
+        <a class="btn btn-ghost" href="#faq" data-pix>Pix (em breve)</a>
+      </div>
+      <p class="fine">Apoio opcional: não é compra/venda do mod nem de conteúdo do jogo, não dá acesso antecipado e não tem recompensa oficial da Telltale/Skybound. Quem apoiar e quiser pode ter o nome nos agradecimentos do changelog. Se não puder doar, sem problemas: baixe, jogue, comenta e compartilha — isso já ajuda MUITO. 🧡</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:var(--bg2);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="eyebrow">Dúvidas frequentes</div>
+    <h2 class="sec">FAQ</h2>
+    <details open><summary>O que é este projeto?</summary><p>É um projeto de fã, sem fins comerciais, que criou uma dublagem em português brasileiro para <i>The Walking Dead: The Telltale Definitive Series</i> — algo que o jogo nunca teve oficialmente (só legendas em PT-BR). As vozes são geradas por IA (Fish Audio S3 Pro) e cada fala é encaixada no tempo e no volume da original.</p></details>
+    <details><summary>É oficial? Posso pagar pra ter acesso?</summary><p>Não é oficial, não é vendido e não tem nenhuma afiliação com a Telltale ou a Skybound. É gratuito — se alguém estiver cobrando pelo mod, não compre. Se quiser apoiar o projeto, é só a doação opcional da seção acima.</p></details>
+    <details><summary>Funciona em console, celular ou na versão antiga da Telltale?</summary><p>Não. Só funciona na versão de PC/Steam do <i>Definitive Series</i>, substituindo um arquivo na pasta <code>Archives</code> do jogo. Não testamos em consoles nem nas versões episódicas antigas.</p></details>
+    <details><summary>Por que algumas falas continuam em inglês?</summary><p>São 252 arquivos: 160 linhas que não têm fala em PT oficial no jogo (anotações de roteiro/textos que não são falados) + ~92 efeitos e grunhidos não-diálogo. Todas as falas de verdade do Episódio 1 (2.703) estão dubladas.</p></details>
+    <details><summary>Vai ter o Episódio 2 e a temporada inteira?</summary><p>A ideia é lançar primeiro uma demo (Ep. 01) e, se a comunidade curtir e aparecer apoio, seguir pro Episódio 2 (v0.2.0) e depois pro resto da 1ª temporada. Anúncios e votações no Discord.</p></details>
+    <details><summary>As legendas do jogo mudaram?</summary><p>Não. O mod substitui só o áudio de voz — as legendas oficiais em PT-BR continuam iguais. Em ~15 falas bem curtas o texto falado foi levemente adaptado pro tempo/pronúncia, mas o sentido é o mesmo e a legenda não muda.</p></details>
+    <details><summary>Como foi feito? (vozes de IA)</summary><p>Elenco de vozes da comunidade Fish Audio (modelos escolhidos personagem por personagem, com direções de voz em PT-BR), geração de 2.703 falas, pós-processamento (corte de silêncio, encaixe de duração, volume), QA automático com reconhecimento de fala (faster-whisper), encode FSB5 e montagem do archive <code>.ttarch2</code>. Pipeline própria do projeto.</p></details>
+    <details><summary>Posso ajudar? / Posso postar no meu canal ou grupo?</summary><p>Sim, e ajuda muito! Compartilhe os vídeos, baixe, comente, reporte falas estranhas e vote nas próximas vozes no Discord. Se você tem um canal/fórum, é só linkar a página do projeto.</p></details>
+    <details><summary>Achei um bug ou uma fala estranha. Onde aviso?</summary><p>Nas <a href="https://github.com/arclann/twd-dublagem-ptbr/issues" rel="noopener">issues do GitHub</a> ou no canal de bugs do <a href="#" rel="noopener">Discord</a> — diz o personagem, onde acontece e o que aconteceu, que entra na v0.1.x.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div style="max-width:62ch">
+      <b style="color:#d9dadc">TWD DUBLAGEM BR</b> — projeto de fã, sem fins comerciais, sem nenhuma afiliação com a Telltale, a Skybound ou os dubladores originais. <i>The Walking Dead</i> e tudo relacionado pertencem aos seus donos. As vozes deste projeto são sintéticas, geradas por IA; os dubladores originais não participam e não endossam.
+      <br><br>Se você é detentor de direitos e quiser que algo seja removido, entre em contato pelas redes do projeto.
+    </div>
+    <div>
+      <div class="foot-links" style="margin-bottom:8px">
+        <a href="#baixar">Baixar</a><a href="#instalar">Instalar</a><a href="#" rel="noopener">YouTube</a><a href="#" rel="noopener">Discord</a><a href="https://github.com/arclann/twd-dublagem-ptbr" rel="noopener">GitHub</a><a href="#apoiar">Apoiar</a>
+      </div>
+      <div>© <span id="ano"></span> TWD Dublagem BR · feito por fã, sem pressa e com café ☕</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('ano').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
