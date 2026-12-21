@@ -68,3 +68,12 @@ O que é: dublagem em português brasileiro para o Episódio 1 da 1ª temporada 
 
 - Projeto, direção de vozes e montagem: **Victor**
 - QA por reconhecimento de fala: faster-whisper · Pipeline de montagem: FSBank + vgmstream + ttarchext (ferramentas próprias do projeto)
+
+## Créditos das imagens
+
+As fotografias usadas no site são de autores do Wikimedia Commons, sob a licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), e receberam recortes, tratamento de cor e, na capa, tipografia própria:
+
+- **Posto de gasolina no topo do site (`hero.jpg` / `hero.webp`):** adaptação de ["Shamrock, OK - Abandoned Gas"](https://commons.wikimedia.org/wiki/File:Shamrock,_OK_-_Abandoned_Gas.jpg), por **TheDoctorWho**, CC BY-SA 4.0. Alterações: recorte 16:9, inversão horizontal, duotone, vinheta e grão.
+- **Casa tomada pela vegetação (capa `cover.jpg` / `cover.webp` e textura `bg-texture.jpg`):** adaptação de ["Abandoned farmhouse, overgrown"](https://commons.wikimedia.org/wiki/File:Abandoned_farmhouse,_overgrown.jpg), por **B137**, CC BY-SA 4.0. Alterações: recorte, dessaturação, tratamento de cor, vinheta, grão e tipografia na capa (Barlow Condensed).
+
+As imagens adaptadas (`hero.jpg`, `hero.webp`, `cover.jpg`, `cover.webp`, `bg-texture.jpg`) são compartilhadas sob a mesma licença **CC BY-SA 4.0**. Para reutilizá-las, mantenha os créditos acima, a licença e a indicação de alterações. As fontes Barlow e Barlow Condensed estão sob a **SIL Open Font License 1.1** (arquivos e licenças em `fonts/`).

@@ -26,6 +26,14 @@ Detalhes completos: [LEIA-ME.md](LEIA-ME.md) · histórico de versões: [CHANGEL
 
 ## 📁 Arquivos do repositório
 
-- `index.html` — site do projeto (GitHub Pages)
-- `avatar.png`, `banner.jpg`, `thumb.jpg`, `short_cover.jpg` — artes do projeto
+- `index.html` — site do projeto (GitHub Pages); fonte em `work/release/site/index.template.html` + `fill_site.py` + `links.json`
+- `hero.jpg` / `hero.webp` — banner principal (fundo do topo)
+- `cover.jpg` / `cover.webp` — imagem de capa usada na seção Demo e nas prévias de link (`og:image`)
+- `bg-texture.jpg` — textura discreta de fundo (seção de download e rodapé)
+- `fonts/` — Barlow e Barlow Condensed (SIL OFL 1.1) e licenças
+- `avatar.png`, `banner.jpg`, `thumb.jpg`, `short_cover.jpg` — artes do canal/YouTube (o site usa o avatar e as novas imagens acima)
 - `LEIA-ME.md`, `CHANGELOG.md`, `README.md`
+
+## 🖼️ Créditos das imagens
+
+As fotos do site são do Wikimedia Commons, licenciadas em **CC BY-SA 4.0**, e receberam recortes, tratamento de cor e (na capa) tipografia própria. Veja os detalhes e links em [LEIA-ME.md](LEIA-ME.md#créditos-das-imagens). As imagens adaptadas (`hero.jpg`, `hero.webp`, `cover.jpg`, `cover.webp`, `bg-texture.jpg`) são compartilhadas sob a mesma licença CC BY-SA 4.0; as fontes estão sob SIL Open Font License 1.1.
