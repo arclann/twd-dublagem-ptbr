@@ -1,6 +1,6 @@
 # TWD Dublagem BR — Dublagem PT-BR de The Walking Dead (Telltale Definitive Series)
 
-Projeto de fã, sem fins comerciais, que dubla em **português brasileiro** (com vozes de IA) o jogo *The Walking Dead: The Telltale Definitive Series* — que nunca teve dublagem em PT-BR, só legendas.
+Dublagem em **português brasileiro** do jogo *The Walking Dead: The Telltale Definitive Series* — que nunca teve dublagem em PT-BR, só legendas.
 
 ## 🌐 Site do projeto
 
@@ -29,7 +29,3 @@ Detalhes completos: [LEIA-ME.md](LEIA-ME.md) · histórico de versões: [CHANGEL
 - `index.html` — site do projeto (GitHub Pages)
 - `avatar.png`, `banner.jpg`, `thumb.jpg`, `short_cover.jpg` — artes do projeto
 - `LEIA-ME.md`, `CHANGELOG.md`, `README.md`
-
-## ⚠️ Aviso
-
-Projeto de fã, **não oficial**, sem fins comerciais e sem nenhuma afiliação com a Telltale, a Skybound ou os dubladores originais. As vozes são sintéticas, geradas por IA (Fish Audio); os dubladores originais não participam e não endossam. *The Walking Dead* e tudo relacionado pertencem aos seus respectivos donos. Se você é detentor de direitos e quiser que algo seja removido, entre em contato.

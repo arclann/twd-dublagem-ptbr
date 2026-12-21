@@ -1,10 +1,8 @@
-# The Walking Dead: The Telltale Definitive Series — Dublagem PT-BR (projeto de fã)
+# The Walking Dead: The Telltale Definitive Series — Dublagem PT-BR
 
 ## DEMO — Episódio 101: "Um Novo Dia" (A New Day) · v0.1.0
 
-O que é: dublagem **não oficial** em português brasileiro, feita com **vozes sintéticas de IA**, para o Episódio 1 da 1ª temporada de *The Walking Dead: The Telltale Definitive Series* (PC/Steam). O jogo nunca teve dublagem em PT-BR (só legendas) — este projeto de fã nasceu pra mudar isso.
-
-> Projeto de fã, sem fins comerciais, sem nenhuma afiliação com a Telltale, a Skybound ou os dubladores originais.
+O que é: dublagem em português brasileiro para o Episódio 1 da 1ª temporada de *The Walking Dead: The Telltale Definitive Series* (PC/Steam). O jogo nunca teve dublagem em PT-BR (só legendas) — este projeto nasceu pra mudar isso.
 
 ---
 
@@ -33,7 +31,7 @@ O que é: dublagem **não oficial** em português brasileiro, feita com **vozes 
 - **Legendas:** não foram alteradas — o jogo continua mostrando as legendas oficiais em PT-BR. Em ~15 falas bem curtas o texto falado foi levemente adaptado pra soar natural e caber no tempo (ex.: "Meu nome é Chet." no lugar de "Sou o Chet."); a legenda continua a oficial.
 - Duração/volume de cada fala foram ajustados pra caber no espaço da fala original e no volume do jogo.
 
-## Elenco principal (vozes de IA — Fish Audio)
+## Elenco principal
 
 | Personagem | Voz base (modelo da comunidade) |
 |---|---|
@@ -62,14 +60,11 @@ O que é: dublagem **não oficial** em português brasileiro, feita com **vozes 
 - **v0.1.0** (19/12/2026) — primeiro lançamento (demo): Ep 101 completo.
 - Veja `CHANGELOG.md` para o histórico.
 
-## Avisos importantes
+## Feedback
 
-- Este é um **projeto de fã, não oficial e sem fins comerciais**. Não venda e não redistribua como se fosse oficial.
-- As vozes são **geradas por IA** (Fish Audio S3 Pro) a partir de modelos de voz da comunidade, algumas delas inspiradas em dubladores brasileiros. Os dubladores originais não participaram deste projeto e não o endossam.
-- *The Walking Dead* e tudo relacionado pertencem à Telltale e à Skybound. Se você é detentor de direitos e quiser que algo seja removido, entre em contato pelo canal do projeto.
 - Encontrou algum bug, fala estranha ou voz que não combinou? Manda pra gente no canal/fórum do projeto — correções saem nas próximas versões.
 
 ## Créditos
 
 - Projeto, direção de vozes e montagem: **Victor**
-- Síntese de voz: Fish Audio (S3 Pro) · QA por reconhecimento de fala: faster-whisper · Pipeline de montagem: FSBank + vgmstream + ttarchext (ferramentas próprias do projeto)
+- QA por reconhecimento de fala: faster-whisper · Pipeline de montagem: FSBank + vgmstream + ttarchext (ferramentas próprias do projeto)
