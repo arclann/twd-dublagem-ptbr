@@ -19,9 +19,11 @@
 <meta name="twitter:image" content="https://arclann.github.io/twd-dublagem-ptbr/cover.jpg">
 <link rel="icon" href="avatar.png">
 <link rel="preload" as="image" href="hero.webp" type="image/webp">
+<link rel="preload" href="fonts/DeadFontWalking.otf" as="font" type="font/otf" crossorigin>
 <link rel="preload" href="fonts/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="fonts/Barlow-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <style>
+@font-face{font-family:"Dead Font Walking";src:url("fonts/DeadFontWalking.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Barlow Condensed";src:url("fonts/BarlowCondensed-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:"Barlow Condensed";src:url("fonts/BarlowCondensed-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:"Barlow Condensed";src:url("fonts/BarlowCondensed-ExtraBold.ttf") format("truetype");font-weight:800;font-style:normal;font-display:swap}
@@ -45,7 +47,7 @@ img{max-width:100%;display:block}
 :focus-visible{outline:2px solid var(--amber2);outline-offset:3px;border-radius:2px}
 .wrap{width:min(var(--max),92vw);margin:0 auto}
 h1,h2,h3{margin:0 0 .5em}
-h2.sec{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(34px,5vw,58px);letter-spacing:.01em;line-height:.93;margin:0 0 14px;color:var(--txt);text-wrap:balance}
+h2.sec{font-family:"Dead Font Walking","Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,4.6vw,56px);letter-spacing:.015em;line-height:1;margin:0 0 16px;color:var(--txt);text-wrap:balance}
 .sec-sub{color:var(--muted);margin:0 0 34px;max-width:66ch;font-size:17px}
 section{padding:86px 0;position:relative}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
@@ -65,9 +67,9 @@ section{padding:86px 0;position:relative}
 /* HEADER */
 header{position:sticky;top:0;z-index:50;background:rgba(9,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:22px;padding:12px 0}
-.brand{display:flex;align-items:center;gap:11px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:23px;letter-spacing:.055em;color:var(--txt);text-transform:uppercase;white-space:nowrap;line-height:1}
+.brand{display:flex;align-items:center;gap:11px;font-family:"Dead Font Walking","Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;font-size:25px;letter-spacing:.035em;color:var(--txt);text-transform:uppercase;white-space:nowrap;line-height:1}
 .brand img{width:40px;height:40px;border-radius:50%}
-.brand span b{color:var(--amber);font-weight:800}
+.brand span b{color:var(--amber);font-weight:400}
 .nav-links{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
 .nav-links a{color:var(--muted);font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;padding:8px 11px;border-radius:4px;transition:color .15s ease}
 .nav-links a:hover{color:var(--txt);text-decoration:none}
@@ -84,7 +86,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(9,11,10,.86);backdrop-fi
 .hero-copy{max-width:680px}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
 .badge{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border:1px solid var(--line2);background:rgba(8,10,9,.55);color:#e3dfd3;border-radius:4px;backdrop-filter:blur(4px)}
-.hero h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(44px,6.1vw,90px);line-height:.88;letter-spacing:.005em;margin:0 0 20px;color:#f4efe3;text-shadow:0 8px 40px rgba(0,0,0,.45)}
+.hero h1{font-family:"Dead Font Walking","Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(44px,7vw,86px);line-height:1;letter-spacing:.015em;margin:0 0 20px;color:#f4efe3;text-shadow:0 8px 40px rgba(0,0,0,.45)}
 .hero h1 em{font-style:normal;color:var(--amber2)}
 .hero p.lead{font-size:clamp(16.5px,1.55vw,19.5px);color:#d8d3c6;max-width:54ch;margin:0 0 30px;line-height:1.6}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
