@@ -1,8 +1,8 @@
-# The Walking Dead: The Telltale Definitive Series — Dublagem PT-BR
+# The Walking Dead: The Telltale Definitive Series - Dublagem PT-BR
 
-## DEMO — Episódio 101: "Um Novo Dia" (A New Day) · v0.1.0
+## DEMO - Episódio 101: "Um Novo Dia" (A New Day) · v0.1.0
 
-O que é: dublagem em português brasileiro para o Episódio 1 da 1ª temporada de *The Walking Dead: The Telltale Definitive Series* (PC/Steam). O jogo nunca teve dublagem em PT-BR (só legendas) — este projeto nasceu pra mudar isso.
+O que é: dublagem em português brasileiro para o Episódio 1 da 1ª temporada de *The Walking Dead: The Telltale Definitive Series* (PC/Steam). O jogo nunca teve dublagem em PT-BR (só legendas), e este projeto nasceu pra mudar isso.
 
 ---
 
@@ -26,9 +26,9 @@ O que é: dublagem em português brasileiro para o Episódio 1 da 1ª temporada 
 
 ## O que está dublado nesta demo
 
-- **2.703 falas dubladas** — todas as falas do episódio que têm texto em português (100% do que o jogo fala no episódio).
+- **2.703 falas dubladas**, todas as falas do episódio que têm texto em português (100% do que o jogo fala no episódio).
 - **252 arquivos continuam com o áudio original em inglês**: 160 linhas que não têm fala em PT oficial (anotações de roteiro/textos que não são falados, como no jogo) + ~92 arquivos de efeitos e grunhidos não-diálogo (`nv_*`).
-- **Legendas:** não foram alteradas — o jogo continua mostrando as legendas oficiais em PT-BR. Em ~15 falas bem curtas o texto falado foi levemente adaptado pra soar natural e caber no tempo (ex.: "Meu nome é Chet." no lugar de "Sou o Chet."); a legenda continua a oficial.
+- **Legendas:** não foram alteradas, e o jogo continua mostrando as legendas oficiais em PT-BR. Em ~15 falas bem curtas o texto falado foi levemente adaptado pra soar natural e caber no tempo (ex.: "Meu nome é Chet." no lugar de "Sou o Chet."); a legenda continua a oficial.
 - Duração/volume de cada fala foram ajustados pra caber no espaço da fala original e no volume do jogo.
 
 ## Elenco principal
@@ -57,12 +57,12 @@ O que é: dublagem em português brasileiro para o Episódio 1 da 1ª temporada 
 
 ## Versão
 
-- **v0.1.0** (19/12/2026) — primeiro lançamento (demo): Ep 101 completo.
+- **v0.1.0** (19/12/2026), primeiro lançamento (demo): Ep 101 completo.
 - Veja `CHANGELOG.md` para o histórico.
 
 ## Feedback
 
-- Encontrou algum bug, fala estranha ou voz que não combinou? Manda pra gente no canal/fórum do projeto — correções saem nas próximas versões.
+- Encontrou algum bug, fala estranha ou voz que não combinou? Manda pra gente no canal/fórum do projeto. As correções saem nas próximas versões.
 
 ## Créditos
 

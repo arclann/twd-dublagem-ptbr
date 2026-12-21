@@ -1,8 +1,8 @@
-# Changelog — Dublagem PT-BR: The Walking Dead (Telltale Definitive Series)
+# Changelog - Dublagem PT-BR: The Walking Dead (Telltale Definitive Series)
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/) · versionamento `MAJOR.MINOR.PATCH` (v0.x = demos/episódios em desenvolvimento).
 
-## [v0.1.0] — 19/12/2026 — DEMO: Episódio 101 "Um Novo Dia"
+## [v0.1.0] - 19/12/2026 - DEMO: Episódio 101 "Um Novo Dia"
 
 ### Adicionado
 - Primeira demo pública: dublagem completa em PT-BR do Episódio 1 da 1ª temporada (2.703 falas).
@@ -16,12 +16,12 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/) · vers
 - Compatível apenas com a versão PC/Steam do Definitive Series.
 
 ### Correções
-- (nenhuma — primeiro lançamento)
+- (nenhuma, primeiro lançamento)
 
 ---
 
 ## Próximos passos (roadmap)
 
-- **v0.1.x** — correções pontuais do Ep 101 conforme feedback da comunidade (falas/vozes específicas).
-- **v0.2.0** — Episódio 102 "Grito de Socorro" (demo).
-- **v1.0.0** — 1ª temporada completa (6 episódios), se o projeto continuar.
+- **v0.1.x** - correções pontuais do Ep 101 conforme feedback da comunidade (falas/vozes específicas).
+- **v0.2.0** - Episódio 102 "Grito de Socorro" (demo).
+- **v1.0.0** - 1ª temporada completa (6 episódios), se o projeto continuar.
