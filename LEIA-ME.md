@@ -73,9 +73,9 @@ O que é: dublagem em português brasileiro para o Episódio 1 da 1ª temporada 
 
 As fotografias usadas no site são de autores do Wikimedia Commons, sob a licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), e receberam recortes, tratamento de cor e, na capa, tipografia própria:
 
-- **Posto de gasolina no topo do site (`hero.jpg` / `hero.webp`):** adaptação de ["Shamrock, OK - Abandoned Gas"](https://commons.wikimedia.org/wiki/File:Shamrock,_OK_-_Abandoned_Gas.jpg), por **TheDoctorWho**, CC BY-SA 4.0. Alterações: recorte 16:9, inversão horizontal, duotone, vinheta e grão.
+- **Posto de gasolina no topo do site (`hero.jpg` / `hero.webp`) e no banner do YouTube (`banner.jpg`):** adaptação de ["Shamrock, OK - Abandoned Gas"](https://commons.wikimedia.org/wiki/File:Shamrock,_OK_-_Abandoned_Gas.jpg), por **TheDoctorWho**, CC BY-SA 4.0. Alterações: recorte 16:9, duotone, vinheta, grão, suavização e escurecimento central no banner, e tipografia própria (Dead Font Walking e Barlow Condensed).
 - **Casa tomada pela vegetação (capa `cover.jpg` / `cover.webp` e textura `bg-texture.jpg`):** adaptação de ["Abandoned farmhouse, overgrown"](https://commons.wikimedia.org/wiki/File:Abandoned_farmhouse,_overgrown.jpg), por **B137**, CC BY-SA 4.0. Alterações: recorte, dessaturação, tratamento de cor, vinheta, grão e tipografia na capa (Barlow Condensed).
 
-As imagens adaptadas (`hero.jpg`, `hero.webp`, `cover.jpg`, `cover.webp`, `bg-texture.jpg`) são compartilhadas sob a mesma licença **CC BY-SA 4.0**. Para reutilizá-las, mantenha os créditos acima, a licença e a indicação de alterações.
+As imagens adaptadas (`hero.jpg`, `hero.webp`, `cover.jpg`, `cover.webp`, `bg-texture.jpg`, `banner.jpg`) são compartilhadas sob a mesma licença **CC BY-SA 4.0**. Para reutilizá-las, mantenha os créditos acima, a licença e a indicação de alterações.
 
 **Fontes:** os títulos principais usam **Dead Font Walking**, de Chequered Ink ([DaFont](https://www.dafont.com/dead-font-walking.font), licença "100% Free", nota do autor "Free for all use!"); como a fonte tem só caracteres ASCII, acentos caem no fallback Barlow Condensed. O restante do site usa **Barlow** e **Barlow Condensed** (licença **SIL Open Font License 1.1**). Arquivos e licenças ficam em `fonts/`.

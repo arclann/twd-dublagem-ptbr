@@ -31,7 +31,7 @@ Detalhes completos: [LEIA-ME.md](LEIA-ME.md) · histórico de versões: [CHANGEL
 - `cover.jpg` / `cover.webp` - imagem de capa usada na seção Demo e nas prévias de link (`og:image`)
 - `bg-texture.jpg` - textura discreta de fundo (seção de download e rodapé)
 - `fonts/` - Dead Font Walking (Chequered Ink, 100% Free, títulos principais) + Barlow e Barlow Condensed (SIL OFL 1.1) e licenças
-- `avatar.png`, `banner.jpg`, `thumb.jpg`, `short_cover.jpg` - artes do canal/YouTube (o site usa o avatar e as novas imagens acima)
+- `avatar.png`, `banner.jpg` (novo banner fotográfico do canal, feito por `make_visuals.py`), `thumb.jpg`, `short_cover.jpg` - artes do canal/YouTube (o site usa o avatar e as novas imagens acima)
 - `LEIA-ME.md`, `CHANGELOG.md`, `README.md`
 
 ## 🖼️ Créditos das imagens
