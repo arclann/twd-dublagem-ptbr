@@ -32,14 +32,14 @@
 @font-face{font-family:"Barlow";src:url("fonts/Barlow-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
 
 :root{
-  --bg:#090b0a; --bg2:#0e110f; --panel:#121612; --panel2:#171c17;
-  --line:rgba(236,229,214,.13); --line2:rgba(236,229,214,.24);
-  --txt:#efe9dc; --muted:#b4b0a2; --dim:#8d8a7d;
-  --amber:#e39543; --amber2:#f2ab5e; --rust:#c05a39; --green:#8fa886; --gold:#e6c36a;
+  --bg:#090b0a; --bg2:#0e110f; --panel:#111511; --panel-hi:#161b15;
+  --line:rgba(236,229,214,.14); --line2:rgba(236,229,214,.26);
+  --txt:#efe9dc; --muted:#b7b3a5; --dim:#8f8c7f;
+  --amber:#e39543; --amber2:#f2ab5e; --green:#8fa886;
   --max:1140px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{margin:0;background:var(--bg);color:var(--txt);font-family:"Barlow","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased}
 a{color:var(--amber2);text-decoration:none}
 a:hover{text-decoration:underline}
@@ -48,172 +48,174 @@ img{max-width:100%;display:block}
 .wrap{width:min(var(--max),92vw);margin:0 auto}
 h1,h2,h3{margin:0 0 .5em}
 h2.sec{font-family:"Dead Font Walking","Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,4.6vw,56px);letter-spacing:.015em;line-height:1;margin:0 0 16px;color:var(--txt);text-wrap:balance}
-.sec-sub{color:var(--muted);margin:0 0 34px;max-width:66ch;font-size:17px}
-section{padding:86px 0;position:relative}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
-.eyebrow::before{content:"";width:26px;height:1px;background:var(--amber);opacity:.85}
+.sec-sub{color:var(--muted);margin:0 0 36px;max-width:66ch;font-size:17px}
+section{padding:84px 0;position:relative}
 
 /* BOTÕES */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:17px;letter-spacing:.06em;text-transform:uppercase;padding:13px 22px;border-radius:6px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease,border-color .15s ease,color .15s ease,filter .15s ease;text-align:center;line-height:1.1}
-.btn:hover{text-decoration:none;transform:translateY(-1px)}
-.btn-primary,.btn-red,.btn-orange{background:linear-gradient(180deg,var(--amber2),var(--amber));color:#181008;border-color:rgba(255,220,170,.22);box-shadow:0 10px 28px rgba(0,0,0,.28)}
-.btn-primary:hover,.btn-red:hover,.btn-orange:hover{filter:brightness(1.05)}
-.btn-ghost{background:rgba(13,16,14,.55);color:var(--txt);border-color:var(--line2);backdrop-filter:blur(4px)}
-.btn-ghost:hover{border-color:rgba(227,149,67,.6);background:rgba(24,27,23,.82)}
-.btn-sm{padding:9px 15px;font-size:15px;border-radius:5px}
-.btn-big{padding:15px 26px;font-size:19px}
-.btn[aria-disabled="true"]{opacity:.5;pointer-events:none;filter:grayscale(.3)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Barlow",sans-serif;font-weight:600;font-size:15.5px;padding:13px 20px;min-height:46px;border-radius:6px;border:1px solid transparent;cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease;text-align:center;line-height:1.15}
+.btn:hover{text-decoration:none}
+.btn-primary,.btn-red,.btn-orange{background:var(--amber);color:#181008;border-color:var(--amber)}
+.btn-primary:hover,.btn-red:hover,.btn-orange:hover{background:var(--amber2);border-color:var(--amber2)}
+.btn-ghost{background:var(--panel);color:var(--txt);border-color:var(--line2)}
+.btn-ghost:hover{border-color:rgba(227,149,67,.65);background:var(--panel-hi)}
+.btn-sm{padding:10px 16px;min-height:44px;font-size:15px;border-radius:5px}
+.btn-big{padding:15px 24px;min-height:52px;font-size:17px}
+.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
 
 /* HEADER */
-header{position:sticky;top:0;z-index:50;background:rgba(9,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:22px;padding:12px 0}
-.brand{display:flex;align-items:center;gap:11px;font-family:"Dead Font Walking","Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;font-size:25px;letter-spacing:.035em;color:var(--txt);text-transform:uppercase;white-space:nowrap;line-height:1}
+.announce{background:#120e0a;border-bottom:1px solid var(--line);font-size:14px;padding:8px 12px;text-align:center;color:#d9c3a4}
+.announce b{color:var(--amber2);font-weight:600}
+.announce a{color:var(--txt);text-decoration:underline;text-underline-offset:3px}
+header{position:sticky;top:0;z-index:50;background:#0a0c0b;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Dead Font Walking","Barlow Condensed",sans-serif;font-weight:400;font-size:25px;letter-spacing:.035em;color:var(--txt);text-transform:uppercase;white-space:nowrap;line-height:1}
 .brand img{width:40px;height:40px;border-radius:50%}
+.brand:hover{text-decoration:none}
 .brand span b{color:var(--amber);font-weight:400}
 .nav-links{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
-.nav-links a{color:var(--muted);font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;padding:8px 11px;border-radius:4px;transition:color .15s ease}
+.nav-links a{color:var(--muted);font-size:15px;font-weight:600;padding:10px 11px;border-radius:4px;transition:color .15s ease}
 .nav-links a:hover{color:var(--txt);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.menu{display:none;position:relative}
+.menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;border:1px solid var(--line2);border-radius:5px;background:var(--panel);font-weight:600;font-size:15px;color:var(--txt)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:"+";margin-left:8px;color:var(--amber2);font-family:"Barlow Condensed",sans-serif;font-size:18px;line-height:1}
+.menu[open] summary::after{content:"-"}
+.menu-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:60;min-width:220px;background:#0c0f0d;border:1px solid var(--line2);border-radius:6px;padding:6px;display:grid;gap:2px}
+.menu-panel a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:4px;color:var(--txt);font-size:15.5px;font-weight:600}
+.menu-panel a:hover{background:var(--panel);text-decoration:none}
 
 /* HERO */
 .hero{padding:0;border-bottom:1px solid var(--line);background:#070908}
-.hero-bg{position:relative;min-height:min(82vh,780px);display:flex;align-items:center;background:#080a09;overflow:hidden}
+.hero-bg{position:relative;min-height:min(80vh,760px);display:flex;align-items:center;background:#080a09;overflow:hidden}
 .hero-media{position:absolute;inset:0;margin:0}
 .hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 42%}
 .hero-bg::before{content:"";position:absolute;inset:0;z-index:1;background:
-  linear-gradient(90deg,rgba(7,9,8,.97) 0%,rgba(7,9,8,.9) 24%,rgba(7,9,8,.6) 48%,rgba(7,9,8,.18) 72%,rgba(7,9,8,.32) 100%),
-  linear-gradient(180deg,rgba(7,9,8,.62) 0%,rgba(7,9,8,.06) 32%,rgba(7,9,8,.5) 78%,rgba(7,9,8,.95) 100%)}
-.hero-in{position:relative;z-index:2;padding:86px 0 64px}
+  linear-gradient(90deg,rgba(7,9,8,.97) 0%,rgba(7,9,8,.9) 26%,rgba(7,9,8,.6) 50%,rgba(7,9,8,.16) 74%,rgba(7,9,8,.3) 100%),
+  linear-gradient(180deg,rgba(7,9,8,.6) 0%,rgba(7,9,8,.04) 34%,rgba(7,9,8,.52) 80%,rgba(7,9,8,.95) 100%)}
+.hero-in{position:relative;z-index:2;padding:88px 0 64px}
 .hero-copy{max-width:680px}
-.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.badge{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border:1px solid var(--line2);background:rgba(8,10,9,.55);color:#e3dfd3;border-radius:4px;backdrop-filter:blur(4px)}
-.hero h1{font-family:"Dead Font Walking","Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(44px,7vw,86px);line-height:1;letter-spacing:.015em;margin:0 0 20px;color:#f4efe3;text-shadow:0 8px 40px rgba(0,0,0,.45)}
+.hero h1{font-family:"Dead Font Walking","Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(44px,7vw,86px);line-height:1;letter-spacing:.015em;margin:0 0 22px;color:#f4efe3;text-shadow:0 6px 28px rgba(0,0,0,.5)}
 .hero h1 em{font-style:normal;color:var(--amber2)}
-.hero p.lead{font-size:clamp(16.5px,1.55vw,19.5px);color:#d8d3c6;max-width:54ch;margin:0 0 30px;line-height:1.6}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
-.cta-note{font-size:14px;color:var(--muted);letter-spacing:.02em;margin:0}
+.hero p.lead{font-size:clamp(16.5px,1.55vw,19.5px);color:#d8d3c6;max-width:52ch;margin:0 0 28px;line-height:1.6}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.cta-note{font-size:14px;color:var(--muted);margin:0}
 .cta-note b{color:var(--txt);font-weight:600}
 
 /* STATS */
 .stats{border-bottom:1px solid var(--line);background:var(--bg2)}
 .stats-grid{display:grid;grid-template-columns:repeat(5,1fr)}
-.stat{padding:26px 12px;text-align:center;border-left:1px solid var(--line)}
+.stat{padding:24px 12px;text-align:center;border-left:1px solid var(--line)}
 .stat:first-child{border-left:0}
-.stat b{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1;color:var(--amber2);letter-spacing:.01em}
-.stat span{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--muted);margin-top:8px;text-transform:uppercase}
+.stat b{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1;color:var(--amber2);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
 
-/* SEÇÕES ALTERNADAS / TEXTURA */
-.section-alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.section-texture{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
-.section-texture::before{content:"";position:absolute;inset:0;background:url("bg-texture.jpg") center/cover no-repeat;opacity:.42;filter:saturate(.75);pointer-events:none}
-.section-texture::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,13,11,.82),rgba(10,13,11,.9));pointer-events:none}
-.section-texture>.wrap{position:relative;z-index:1}
-
-/* CARDS / TEXTO */
-.grid{display:grid;gap:16px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px}
-.card h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:21px;letter-spacing:.03em;text-transform:uppercase;margin-bottom:6px;line-height:1.15}
-.card p{margin:0;color:var(--muted);font-size:15px}
-.note{font-size:14px;color:var(--muted);line-height:1.55}
+/* SEÇÕES */
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.texture{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.texture::before{content:"";position:absolute;inset:0;background:url("bg-texture.jpg") center/cover no-repeat;opacity:.42;pointer-events:none}
+.texture::after{content:"";position:absolute;inset:0;background:rgba(10,13,11,.86);pointer-events:none}
+.texture>.wrap{position:relative;z-index:1}
 
 /* DEMO / CAPA */
-.teaser{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:38px;align-items:start}
-.cover-frame{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.teaser{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:36px;align-items:start}
+.cover-frame{margin:0}
 .cover-frame picture{margin:0}
-.cover-frame img{width:100%;height:auto;border-radius:4px}
-.cover-frame figcaption{display:flex;justify-content:space-between;gap:12px;padding:10px 4px 2px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
-.cover-frame figcaption span:last-child{color:var(--amber)}
+.cover-frame img{width:100%;height:auto;border:1px solid var(--line2);border-radius:4px}
+.cover-frame figcaption{display:flex;justify-content:space-between;gap:12px;padding:10px 2px 0;font-size:13.5px;color:var(--dim)}
+.cover-frame figcaption span:last-child{color:var(--muted)}
 .teaser-side{display:grid;gap:18px}
-.audio-box{background:linear-gradient(150deg,rgba(227,149,67,.12),rgba(18,22,18,.92) 55%);border:1px solid var(--line);border-left:2px solid var(--amber);border-radius:8px;padding:22px 24px}
-.audio-box b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:22px;letter-spacing:.03em;text-transform:uppercase;color:var(--txt);display:block;line-height:1.1}
-.audio-box .note{margin-top:8px}
+.audio-box{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
+.audio-box b{font-weight:600;font-size:18px;line-height:1.25;color:var(--txt);display:block}
+.audio-box .note{margin-top:6px}
 .quote-list{list-style:none;margin:0;padding:0;display:grid}
-.quote-list li{padding:12px 0 12px 16px;border-left:2px solid rgba(227,149,67,.38);border-bottom:1px solid var(--line);font-size:16px;color:#ddd8cb;background:linear-gradient(90deg,rgba(227,149,67,.055),transparent 62%)}
+.quote-list li{padding:12px 0 12px 16px;border-left:1px solid var(--line2);border-bottom:1px solid var(--line);font-size:16px;color:#ddd8cb}
 .quote-list li:last-child{border-bottom:0}
-.quote-list li b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:15px;color:var(--amber2);margin-right:8px}
+.quote-list li b{display:inline;font-weight:600;font-size:14.5px;color:var(--amber2);margin-right:6px}
 .quote-list li small{color:var(--dim);margin-left:6px}
 
 /* DOWNLOAD */
-.dl-card{background:rgba(13,16,14,.86);border:1px solid var(--line2);border-radius:10px;padding:30px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px;backdrop-filter:blur(6px);box-shadow:0 24px 60px rgba(0,0,0,.25)}
-.dl-card h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(24px,2.6vw,32px);letter-spacing:.02em;line-height:1.05;margin:0 0 8px}
-.file-pill{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:11px 2px;font-size:14.5px;margin:0}
-.file-pill:first-child{border-top:1px solid var(--line)}
-.file-pill b{font-weight:600;color:#e6e1d5;word-break:break-word}
-.file-pill span{margin-left:auto;color:var(--dim);white-space:nowrap;font-size:13px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.dl-card{background:#0f130f;border:1px solid var(--line2);border-radius:8px;padding:28px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px}
+.dl-card h3{font-family:"Barlow",sans-serif;font-weight:600;font-size:clamp(21px,2.2vw,26px);line-height:1.2;margin:0 0 8px;color:var(--txt)}
+.file-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.file-list li{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.file-name{color:#e6e1d5;font-weight:600;overflow-wrap:anywhere}
+.file-meta{color:var(--dim);font-size:13.5px;white-space:nowrap}
 .mirrors{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.mirrors a{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:4px;padding:8px 12px;background:rgba(9,11,10,.4);color:#e5e0d4;transition:border-color .15s ease,color .15s ease}
+.mirrors a{font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:4px;padding:9px 12px;min-height:40px;display:inline-flex;align-items:center;background:transparent;color:#e5e0d4;transition:border-color .15s ease,color .15s ease}
 .mirrors a:hover{border-color:rgba(227,149,67,.55);color:var(--amber2);text-decoration:none}
 
-/* PASSOS */
+/* INSTALAÇÃO */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:st}
-.step{border-top:1px solid var(--line2);padding:18px 2px 0;position:relative}
-.step::before{counter-increment:st;content:"0" counter(st);display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:42px;line-height:1;color:var(--amber);margin-bottom:12px}
-.step h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:22px;letter-spacing:.03em;text-transform:uppercase;margin:0 0 8px;line-height:1.1}
-.step p{font-size:14.5px;color:var(--muted);margin:0}
+.step{border-top:1px solid var(--line2);padding:16px 2px 0;position:relative}
+.step::before{counter-increment:st;content:"0" counter(st);display:block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:36px;line-height:1;color:var(--amber);margin-bottom:10px;font-variant-numeric:tabular-nums}
+.step h3{font-weight:600;font-size:18px;line-height:1.25;margin:0 0 6px;color:var(--txt)}
+.step p{font-size:15px;color:var(--muted);margin:0}
+.info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:32px}
+.info-col{border-top:1px solid var(--line2);padding-top:16px}
+.info-col h3{font-weight:600;font-size:17px;line-height:1.3;margin:0 0 8px;color:var(--txt)}
+.info-col p{margin:0;font-size:15px;color:var(--muted)}
 code,kbd{font-family:Consolas,"Cascadia Mono",monospace;font-size:.86em;background:#0b0e0c;border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:#f2c08b;word-break:break-word}
 
 /* ELENCO */
 .cast-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px}
-.cast{border-top:1px solid var(--line);padding:13px 0 14px}
-.cast b{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:20px;letter-spacing:.04em;text-transform:uppercase;color:var(--txt);line-height:1.05}
-.cast span{display:block;font-size:13.5px;color:var(--muted);margin-top:4px;line-height:1.45}
+.cast{border-top:1px solid var(--line);padding:12px 0 14px}
+.cast b{display:block;font-weight:600;font-size:15.5px;color:var(--txt);line-height:1.25}
+.cast span{display:block;font-size:14px;color:var(--muted);margin-top:3px;line-height:1.45}
 
 /* TIMELINE */
 .tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:1px solid var(--line2);display:grid;gap:24px}
 .tl li{position:relative}
-.tl li::before{content:"";position:absolute;left:-32px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(227,149,67,.14)}
-.tl li.done::before{background:var(--green);box-shadow:0 0 0 4px rgba(143,168,134,.16)}
-.tl h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:22px;letter-spacing:.03em;text-transform:uppercase;margin:0 0 4px;line-height:1.1}
-.tl h3 span{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:14px;letter-spacing:.12em;color:var(--amber2);margin-right:10px}
+.tl li::before{content:"";position:absolute;left:-32px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--amber)}
+.tl li.done::before{background:var(--green)}
+.tl h3{font-weight:600;font-size:17px;line-height:1.35;margin:0 0 4px;color:var(--txt)}
+.tl h3 span{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:14px;color:var(--amber2);margin-right:8px}
 .tl p{margin:0;color:var(--muted);font-size:15px}
 
 /* APOIO */
-.support{background:linear-gradient(135deg,rgba(227,149,67,.13),rgba(15,18,16,.94) 55%);border:1px solid rgba(227,149,67,.32);border-radius:10px;padding:34px}
-.support .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.support ul{color:var(--muted);font-size:15px;margin:12px 0 0;padding-left:20px}
-.support .fine{font-size:13.5px;color:var(--dim);margin-top:16px;line-height:1.55}
+.support{background:#10140f;border:1px solid var(--line2);border-radius:8px;padding:32px}
+.support p{margin:0 0 16px;color:#ddd8cb;max-width:70ch;font-size:16px}
+.tiers{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-width:62ch}
+.tiers li{display:flex;gap:12px;align-items:baseline;font-size:15px;color:var(--muted)}
+.tiers b{color:var(--txt);font-weight:600;min-width:76px}
+.support .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.support .fine{font-size:13.5px;color:var(--dim);margin:14px 0 0;line-height:1.55;max-width:80ch}
 
 /* FAQ */
-details{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:0 18px;margin:10px 0;transition:border-color .15s ease}
-details[open]{border-color:var(--line2)}
-summary{cursor:pointer;font-weight:600;padding:16px 0;font-size:16px;list-style:none;display:flex;gap:12px;align-items:baseline}
+.faq-list{border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:0 2px}
+summary{cursor:pointer;font-weight:600;padding:18px 0;font-size:16px;line-height:1.4;list-style:none;display:flex;gap:12px;align-items:baseline;min-height:44px}
 summary::-webkit-details-marker{display:none}
-summary::before{content:"+";color:var(--amber2);font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:20px;line-height:1;width:14px;flex:none}
-details[open] summary::before{content:"–"}
-details p{margin:0 0 17px 26px;color:var(--muted);font-size:15px}
+summary::before{content:"+";color:var(--amber2);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:20px;line-height:1;width:14px;flex:none}
+details[open] summary::before{content:"-"}
+details p{margin:0 0 18px 26px;color:var(--muted);font-size:15px;max-width:76ch}
 
 /* FOOTER */
-footer{position:relative;border-top:1px solid var(--line);background:#070908 url("bg-texture.jpg") center/cover no-repeat;padding:36px 0 40px;color:var(--dim);font-size:13.5px;overflow:hidden}
-footer::before{content:"";position:absolute;inset:0;background:rgba(7,9,8,.9);pointer-events:none}
-footer .wrap{position:relative;z-index:1}
+footer{border-top:1px solid var(--line);background:#070908;padding:32px 0 36px;color:var(--dim);font-size:13.5px}
 .foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start}
 footer a{color:#d6d1c4}
 .foot-links{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:8px}
-.foot-credits{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:#7f7d72;line-height:1.55;max-width:92ch}
+.foot-credits{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:#828075;line-height:1.55;max-width:92ch}
 .foot-credits a{color:#a9a69a}
-
-/* ANÚNCIO */
-.announce{background:#120e0a;border-bottom:1px solid rgba(227,149,67,.22);font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:14.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;text-align:center;color:#e7c49c}
-.announce b{color:var(--amber2);font-weight:700}
 
 /* RESPONSIVO */
 @media(max-width:1000px){
   .cast-grid{grid-template-columns:repeat(3,1fr)}
 }
 @media(max-width:900px){
-  section{padding:70px 0}
-  .teaser{grid-template-columns:1fr;gap:28px}
-  .steps{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:860px){
+  section{padding:68px 0}
   .nav-links{display:none}
+  .nav-actions{margin-left:auto}
+  .menu{display:block}
   .hero-bg{min-height:0;align-items:flex-end}
   .hero-media img{object-position:70% 38%}
-  .hero-bg::before{background:
-    linear-gradient(180deg,rgba(7,9,8,.42) 0%,rgba(7,9,8,.62) 26%,rgba(7,9,8,.9) 58%,rgba(7,9,8,.97) 100%)}
+  .hero-bg::before{background:linear-gradient(180deg,rgba(7,9,8,.42) 0%,rgba(7,9,8,.64) 26%,rgba(7,9,8,.9) 58%,rgba(7,9,8,.97) 100%)}
   .hero-in{padding:220px 0 54px}
   .hero-copy{max-width:none}
+  .teaser{grid-template-columns:1fr;gap:28px}
+  .steps{grid-template-columns:repeat(2,1fr)}
   .dl-card{grid-template-columns:1fr;padding:24px;gap:22px}
-  .support{padding:26px}
+  .support{padding:24px}
 }
 @media(max-width:760px){
   .stats-grid{grid-template-columns:repeat(2,1fr)}
@@ -222,26 +224,28 @@ footer a{color:#d6d1c4}
   .stat:nth-child(-n+2){border-top:0}
   .stat:last-child{grid-column:span 2;border-left:0}
   .cast-grid{grid-template-columns:repeat(2,1fr);gap:0 18px}
+  .info-grid{grid-template-columns:1fr;gap:22px}
 }
 @media(max-width:560px){
-  section{padding:58px 0}
+  section{padding:56px 0}
+  .nav-actions>.btn{display:none}
+  .announce{font-size:13px;padding:8px 10px}
   .steps{grid-template-columns:1fr;gap:18px}
   .hero h1{font-size:clamp(40px,11.5vw,58px)}
   .hero-in{padding:190px 0 46px}
   .cta-row .btn{flex:1 1 100%}
-  .cover-frame figcaption{flex-direction:column;gap:4px}
+  .cover-frame figcaption{flex-direction:column;gap:2px}
   .cast-grid{grid-template-columns:1fr}
   details p{margin-left:0}
-  .support{padding:22px}
   .dl-card{padding:20px}
-}
-@media(max-width:560px){
-  .announce{font-size:13px;letter-spacing:.05em;padding:8px 10px}
+  .support{padding:20px}
+  .tiers li{flex-direction:column;gap:2px}
 }
 @media(max-width:430px){
   .brand{font-size:20px}
   .brand img{width:36px;height:36px}
   .hero p.lead{font-size:16px}
+  .nav{gap:10px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -251,7 +255,7 @@ footer a{color:#d6d1c4}
 </head>
 <body>
 
-<div class="announce"><b>Dublagem PT-BR</b> · demo do Ep. 1 em breve, <a href="#demo">saiba mais</a></div>
+<div class="announce"><b>Dublagem PT-BR</b> · demo do Ep. 1 em breve · <a href="#demo">saiba mais</a></div>
 
 <header>
   <div class="wrap nav">
@@ -265,7 +269,22 @@ footer a{color:#d6d1c4}
       <a href="#apoiar">Apoiar</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-ghost btn-sm" href="https://github.com/arclann/twd-dublagem-ptbr" rel="noopener">GitHub</a>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm" href="https://github.com/arclann/twd-dublagem-ptbr" rel="noopener">GitHub</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav class="menu-panel" aria-label="Menu">
+          <a href="#demo">Demo</a>
+          <a href="#baixar">Baixar</a>
+          <a href="#instalar">Instalar</a>
+          <a href="#elenco">Elenco</a>
+          <a href="#changelog">Changelog</a>
+          <a href="#apoiar">Apoiar</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://github.com/arclann/twd-dublagem-ptbr" rel="noopener">GitHub</a>
+        </nav>
+      </details>
+    </div>
   </div>
 </header>
 
@@ -280,19 +299,13 @@ footer a{color:#d6d1c4}
     </picture>
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <div class="badges">
-          <span class="badge">Dublagem PT-BR</span>
-          <span class="badge">PC / Steam</span>
-          <span class="badge">Grátis</span>
-        </div>
         <h1>The Walking Dead<br><em>agora em PT-BR.</em></h1>
         <p class="lead">O jogo nunca teve dublagem em português, só legenda. Então o projeto fez: o <b>Episódio 1 (“Um Novo Dia”)</b> inteiro dublado em PT-BR, com <b>2.703 falas</b> e <b>27 vozes</b>. Grátis, com instalação em 2 minutos.</p>
         <div class="cta-row">
           <a class="btn btn-primary btn-big" href="https://www.youtube.com/@twddublagembr" rel="noopener">Ver no YouTube</a>
           <a class="btn btn-ghost btn-big" href="#elenco">Elenco de vozes</a>
-          <a class="btn btn-ghost btn-big" href="#baixar">Download em breve</a>
         </div>
-        <p class="cta-note">Windows · PC/Steam · <b>lançamento em breve</b></p>
+        <p class="cta-note">Windows · PC/Steam · <b>download em breve</b></p>
       </div>
     </div>
   </div>
@@ -311,7 +324,6 @@ footer a{color:#d6d1c4}
 <!-- DEMO / TEASER -->
 <section id="demo">
   <div class="wrap">
-    <div class="eyebrow">Demo v0.1.0 - Ep. 101</div>
     <h2 class="sec">O que vem na demo</h2>
     <p class="sec-sub">O Episódio 1 (“Um Novo Dia”) inteiro dublado em PT-BR: 2.703 falas, 27 vozes, cada fala encaixada no tempo e no volume da original. O projeto está em finalização, e enquanto o download e os primeiros vídeos não saem, dá uma olhada nas vozes e nas falas mais marcantes.</p>
     <div class="teaser">
@@ -320,11 +332,11 @@ footer a{color:#d6d1c4}
           <source srcset="cover.webp" type="image/webp">
           <img src="cover.jpg" alt="Capa do TWD Dublagem BR: uma casa abandonada escondida pela vegetação, com o título THE WALKING DEAD e a chamada DUBLADO EM PT-BR" width="1600" height="900" decoding="async">
         </picture>
-        <figcaption><span>Ep. 101 · Um Novo Dia</span><span>TWD Dublagem BR</span></figcaption>
+        <figcaption><span>Ep. 101 · Um Novo Dia</span><span>Capa TWD Dublagem BR</span></figcaption>
       </figure>
       <div class="teaser-side">
         <div class="audio-box">
-          <b>Em breve: vídeo de lançamento + download</b>
+          <b>Em breve: vídeo de lançamento e download</b>
           <p class="note">Segue o canal no YouTube e entra no Discord pra saber primeiro quando a demo sair.</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
             <a class="btn btn-primary btn-sm" href="https://www.youtube.com/@twddublagembr" rel="noopener">Ver no YouTube</a>
@@ -345,9 +357,8 @@ footer a{color:#d6d1c4}
 </section>
 
 <!-- BAIXAR -->
-<section id="baixar" class="section-texture">
+<section id="baixar" class="texture">
   <div class="wrap">
-    <div class="eyebrow">Download</div>
     <h2 class="sec">Baixar a demo (em breve)</h2>
     <p class="sec-sub">O mod é um único arquivo (<code>.ttarch2</code>): substitui só o áudio de voz do Episódio 1. O resto do jogo, e as legendas oficiais em PT-BR, ficam intactos. <b>O download ainda não foi liberado: sai em breve nesta página e no GitHub Releases.</b></p>
     <div class="dl-card">
@@ -359,17 +370,19 @@ footer a{color:#d6d1c4}
           <a class="btn btn-ghost btn-big" href="https://github.com/arclann/twd-dublagem-ptbr/releases" rel="noopener">Acompanhar no GitHub Releases</a>
         </div>
         <div class="mirrors">
-          <a href="https://github.com/arclann/twd-dublagem-ptbr/issues" rel="noopener">Reportar bug / sugestão</a>
+          <a href="https://github.com/arclann/twd-dublagem-ptbr/issues" rel="noopener">Reportar bug ou sugestão</a>
           <a href="https://discord.gg/CuZRJntUa2" rel="noopener">Discord</a>
           <a href="#instalar">Como vai ser a instalação</a>
         </div>
       </div>
       <div>
-        <div class="file-pill"><b>📦 TWD_PTBR_Demo_Ep101_v0.1.0.zip</b><span>~87 MB</span></div>
-        <div class="file-pill"><b>📄 LEIA-ME.md</b><span>instalação + FAQ</span></div>
-        <div class="file-pill"><b>📜 CHANGELOG.md</b><span>versões</span></div>
-        <div class="file-pill"><b>🎮 WDC_pc_WalkingDead101_voice.ttarch2</b><span>o mod</span></div>
-        <p class="note" style="margin-top:12px">Enquanto o download não sai, segue o canal no YouTube e entra no Discord pra saber primeiro.</p>
+        <ul class="file-list">
+          <li><span class="file-name">TWD_PTBR_Demo_Ep101_v0.1.0.zip</span><span class="file-meta">~87 MB</span></li>
+          <li><span class="file-name">LEIA-ME.md</span><span class="file-meta">instalação + FAQ</span></li>
+          <li><span class="file-name">CHANGELOG.md</span><span class="file-meta">versões</span></li>
+          <li><span class="file-name">WDC_pc_WalkingDead101_voice.ttarch2</span><span class="file-meta">o mod</span></li>
+        </ul>
+        <p class="note" style="margin-top:14px">Enquanto o download não sai, segue o canal no YouTube e entra no Discord pra saber primeiro.</p>
       </div>
     </div>
   </div>
@@ -378,7 +391,6 @@ footer a{color:#d6d1c4}
 <!-- INSTALAR -->
 <section id="instalar">
   <div class="wrap">
-    <div class="eyebrow">Passo a passo</div>
     <h2 class="sec">Como instalar (2 minutos)</h2>
     <p class="sec-sub">Só copiar um arquivo. Faça o backup do original antes, é o que garante a volta pro inglês a qualquer momento.</p>
     <div class="steps">
@@ -387,49 +399,52 @@ footer a{color:#d6d1c4}
       <div class="step"><h3>Faça backup do original</h3><p>Copie <code>WDC_pc_WalkingDead101_voice.ttarch2</code> pra outro lugar (ou renomeie pra <code>...ORIGINAL.ttarch2</code>).</p></div>
       <div class="step"><h3>Substitua e jogue</h3><p>Copie o <code>WDC_pc_WalkingDead101_voice.ttarch2</code> do zip pra <code>Archives</code>, substituindo o original. Abra o jogo → 1ª temporada → Episódio 1.</p></div>
     </div>
-    <div class="card" style="margin-top:28px">
-      <h3>🔁 Pra desinstalar (voltar ao inglês)</h3>
-      <p>Apague o arquivo modificado em <code>Archives</code> e renomeie seu backup de volta para <code>WDC_pc_WalkingDead101_voice.ttarch2</code>, ou no Steam: <b>Propriedades → Arquivos instalados → Verificar integridade dos arquivos do jogo</b>.</p>
-      <h3 style="margin-top:16px">📝 O que está dublado</h3>
-      <p>2.703 falas (todas as que têm texto em PT) · 252 arquivos continuam em inglês: 160 linhas sem fala PT oficial/anotações + ~92 efeitos/grunhidos não-diálogo. Legendas oficiais preservadas. Em ~15 falas bem curtas o texto falado foi levemente adaptado pro tempo/pronúncia (a legenda não muda). <a href="LEIA-ME.md" rel="noopener">Leia o LEIA-ME completo</a>.</p>
+    <div class="info-grid">
+      <div class="info-col">
+        <h3>Pra desinstalar (voltar ao inglês)</h3>
+        <p>Apague o arquivo modificado em <code>Archives</code> e renomeie seu backup de volta para <code>WDC_pc_WalkingDead101_voice.ttarch2</code>, ou no Steam: <b>Propriedades → Arquivos instalados → Verificar integridade dos arquivos do jogo</b>.</p>
+      </div>
+      <div class="info-col">
+        <h3>O que está dublado</h3>
+        <p>2.703 falas (todas as que têm texto em PT). 252 arquivos continuam em inglês: 160 linhas sem fala PT oficial/anotações + ~92 efeitos/grunhidos não-diálogo. Legendas oficiais preservadas. Em ~15 falas bem curtas o texto falado foi levemente adaptado pro tempo/pronúncia (a legenda não muda). <a href="LEIA-ME.md" rel="noopener">Leia o LEIA-ME completo</a>.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ELENCO -->
-<section id="elenco" class="section-alt">
+<section id="elenco" class="alt">
   <div class="wrap">
-    <div class="eyebrow">Elenco</div>
     <h2 class="sec">As 27 vozes do Ep. 01</h2>
     <p class="sec-sub">Cada personagem tem uma voz própria, escolhida um a um, com direção de idade, sotaque e tom, do Lee ao rádio da polícia.</p>
     <div class="cast-grid">
-      <div class="cast"><b>Lee</b><span>voz grave e rasgada - Kratos (Ramon Bomfim)</span></div>
-      <div class="cast"><b>Clementine</b><span>jovem, doce e expressiva - Lola Bunny PT-BR (Raissa Bueno)</span></div>
-      <div class="cast"><b>Kenny</b><span>caipira, fanho e agudo - Arthur Morgan + direção</span></div>
-      <div class="cast"><b>Duck</b><span>menino caipira fanho e elétrico - SIMBA + direção</span></div>
-      <div class="cast"><b>Katjaa</b><span>mãe madura, gentil e calorosa - senhora 50+ + direção</span></div>
-      <div class="cast"><b>Glenn</b><span>jovem nerd, fanho, sotaque asiático marcante - Homem-Aranha Espetacular 2 + direção</span></div>
-      <div class="cast"><b>Carley</b><span>jornalista confiante, voz rouca e sarcástica - Katherine Pierce + direção</span></div>
-      <div class="cast"><b>Doug</b><span>nerd, tímido e simpático - Peter Parker + direção</span></div>
-      <div class="cast"><b>Lilly</b><span>firme e dramática - Feiticeira Escarlate</span></div>
-      <div class="cast"><b>Larry</b><span>rabugento, bruto, grave e rouco - Rambo + direção</span></div>
-      <div class="cast"><b>Shawn</b><span>jovem trabalhador rural, caipira marcante - Seishiro Nagi + direção</span></div>
-      <div class="cast"><b>Hershel</b><span>fazendeiro sábio, firme e caloroso - Walter White + direção</span></div>
-      <div class="cast"><b>Cop</b><span>policial rodoviário falador e simpático - Seu Madruga + direção</span></div>
-      <div class="cast"><b>Mitchell</b><span>policial durão, seco e autoritário - Negan + direção</span></div>
-      <div class="cast"><b>Chet</b><span>jovem trabalhador rural meio bobo e simpático - Olaf + direção</span></div>
-      <div class="cast"><b>Motel Girl</b><span>jovem apavorada e chorando - Ellie Williams PT-BR</span></div>
-      <div class="cast"><b>Diana (mãe da Clem)</b><span>mãe preocupada e natural - Simple (mulher de 30 anos)</span></div>
-      <div class="cast"><b>Woman</b><span>walker do celeiro - Hinata + direção de zumbi</span></div>
-      <div class="cast"><b>Andy</b><span>fazendeiro simpático - Dante (DMC) + direção</span></div>
-      <div class="cast"><b>Mark</b><span>fazendeiro - Toretto + direção</span></div>
-      <div class="cast"><b>Bandit</b><span>bandido ameaçador - Denji + direção</span></div>
-      <div class="cast"><b>Ben</b><span>apavorado em pânico - Subaru + direção</span></div>
-      <div class="cast"><b>David</b><span>homem sofrendo e implorando - Capitão Nascimento + direção</span></div>
-      <div class="cast"><b>Rádio (WABE)</b><span>âncora profissional - William Bonner + direção</span></div>
-      <div class="cast"><b>Alerta de emergência</b><span>locutor oficial de rádio - Voz de Operador de Rádio + direção</span></div>
-      <div class="cast"><b>Rádio da polícia</b><span>despachante rápido e monótono - Voz de Rádio Operador + direção</span></div>
-      <div class="cast"><b>Secretária eletrônica</b><span>voz calma e neutra - Voz Robótica Oficial + direção</span></div>
+      <div class="cast"><b>Lee</b><span>voz grave e rasgada, Kratos (Ramon Bomfim)</span></div>
+      <div class="cast"><b>Clementine</b><span>jovem, doce e expressiva, Lola Bunny PT-BR (Raissa Bueno)</span></div>
+      <div class="cast"><b>Kenny</b><span>caipira, fanho e agudo, Arthur Morgan + direção</span></div>
+      <div class="cast"><b>Duck</b><span>menino caipira fanho e elétrico, SIMBA + direção</span></div>
+      <div class="cast"><b>Katjaa</b><span>mãe madura, gentil e calorosa, senhora 50+ + direção</span></div>
+      <div class="cast"><b>Glenn</b><span>jovem nerd, fanho, sotaque asiático marcante, Homem-Aranha Espetacular 2 + direção</span></div>
+      <div class="cast"><b>Carley</b><span>jornalista confiante, voz rouca e sarcástica, Katherine Pierce + direção</span></div>
+      <div class="cast"><b>Doug</b><span>nerd, tímido e simpático, Peter Parker + direção</span></div>
+      <div class="cast"><b>Lilly</b><span>firme e dramática, Feiticeira Escarlate</span></div>
+      <div class="cast"><b>Larry</b><span>rabugento, bruto, grave e rouco, Rambo + direção</span></div>
+      <div class="cast"><b>Shawn</b><span>jovem trabalhador rural, caipira marcante, Seishiro Nagi + direção</span></div>
+      <div class="cast"><b>Hershel</b><span>fazendeiro sábio, firme e caloroso, Walter White + direção</span></div>
+      <div class="cast"><b>Cop</b><span>policial rodoviário falador e simpático, Seu Madruga + direção</span></div>
+      <div class="cast"><b>Mitchell</b><span>policial durão, seco e autoritário, Negan + direção</span></div>
+      <div class="cast"><b>Chet</b><span>jovem trabalhador rural meio bobo e simpático, Olaf + direção</span></div>
+      <div class="cast"><b>Motel Girl</b><span>jovem apavorada e chorando, Ellie Williams PT-BR</span></div>
+      <div class="cast"><b>Diana (mãe da Clem)</b><span>mãe preocupada e natural, Simple (mulher de 30 anos)</span></div>
+      <div class="cast"><b>Woman</b><span>walker do celeiro, Hinata + direção de zumbi</span></div>
+      <div class="cast"><b>Andy</b><span>fazendeiro simpático, Dante (DMC) + direção</span></div>
+      <div class="cast"><b>Mark</b><span>fazendeiro, Toretto + direção</span></div>
+      <div class="cast"><b>Bandit</b><span>bandido ameaçador, Denji + direção</span></div>
+      <div class="cast"><b>Ben</b><span>apavorado em pânico, Subaru + direção</span></div>
+      <div class="cast"><b>David</b><span>homem sofrendo e implorando, Capitão Nascimento + direção</span></div>
+      <div class="cast"><b>Rádio (WABE)</b><span>âncora profissional, William Bonner + direção</span></div>
+      <div class="cast"><b>Alerta de emergência</b><span>locutor oficial de rádio, Voz de Operador de Rádio + direção</span></div>
+      <div class="cast"><b>Rádio da polícia</b><span>despachante rápido e monótono, Voz de Rádio Operador + direção</span></div>
+      <div class="cast"><b>Secretária eletrônica</b><span>voz calma e neutra, Voz Robótica Oficial + direção</span></div>
     </div>
   </div>
 </section>
@@ -437,7 +452,6 @@ footer a{color:#d6d1c4}
 <!-- CHANGELOG -->
 <section id="changelog">
   <div class="wrap">
-    <div class="eyebrow">Versionamento</div>
     <h2 class="sec">Changelog &amp; roadmap</h2>
     <p class="sec-sub">Cada atualização sai com versão e changelog (GitHub Releases + post fixado no Discord).</p>
     <ul class="tl">
@@ -453,38 +467,38 @@ footer a{color:#d6d1c4}
 <section id="apoiar" style="padding-top:0">
   <div class="wrap">
     <div class="support">
-      <div class="eyebrow">Apoio opcional</div>
       <h2 class="sec">Ajuda o projeto a continuar</h2>
-      <p style="color:#e8e4d9;max-width:72ch">O mod é e sempre será <b>gratuito</b>. Se quiser dar uma força opcional, qualquer valor ajuda a cobrir os custos (hospedagem dos arquivos, ferramentas, tempo e café pra revisar mais de 2.700 falas por episódio).</p>
-      <ul>
-        <li>☕ R$ 25, um café pro episódio sair mais rápido</li>
-        <li>🎙️ R$ 100, ferramentas pros retakes de um episódio</li>
-        <li>💾 R$ 200, hospedagem/mirrors pra mais um episódio</li>
+      <p>O mod é e sempre será <b>gratuito</b>. Se quiser dar uma força opcional, qualquer valor ajuda a cobrir os custos (hospedagem dos arquivos, ferramentas, tempo e café pra revisar mais de 2.700 falas por episódio).</p>
+      <ul class="tiers">
+        <li><b>R$ 25</b><span>um café pro episódio sair mais rápido</span></li>
+        <li><b>R$ 100</b><span>ferramentas pros retakes de um episódio</span></li>
+        <li><b>R$ 200</b><span>hospedagem/mirrors pra mais um episódio</span></li>
       </ul>
       <div class="row">
         <a class="btn btn-orange" href="#" rel="noopener">LivePix (Pix)</a>
         <a class="btn btn-ghost" href="#" rel="noopener">Ko-fi</a>
         <a class="btn btn-ghost" href="#" rel="noopener">Apoia.se</a>
       </div>
-      <p class="fine" style="margin-top:10px">Links de apoio em ativação, em breve.</p>
-      <p class="fine">Apoio opcional, sem acesso antecipado nem recompensas. Quem apoiar e quiser pode ter o nome nos agradecimentos do changelog. Se não puder doar, sem problemas: baixe, jogue, comenta e compartilha, isso já ajuda MUITO. 🧡</p>
+      <p class="fine">Links de apoio em ativação, em breve.</p>
+      <p class="fine">Apoio opcional, sem acesso antecipado nem recompensas. Quem apoiar e quiser pode ter o nome nos agradecimentos do changelog. Se não puder doar, sem problemas: baixe, jogue, comenta e compartilha, isso já ajuda MUITO.</p>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" class="section-alt">
+<section id="faq" class="alt">
   <div class="wrap">
-    <div class="eyebrow">Dúvidas frequentes</div>
-    <h2 class="sec">FAQ</h2>
-    <details open><summary>O que é este projeto?</summary><p>É uma dublagem em português brasileiro para <i>The Walking Dead: The Telltale Definitive Series</i>, o jogo nunca teve dublagem (só legendas em PT-BR). Cada fala é encaixada no tempo e no volume da original.</p></details>
-    <details><summary>Funciona em console, celular ou na versão antiga da Telltale?</summary><p>Não. Só funciona na versão de PC/Steam do <i>Definitive Series</i>, substituindo um arquivo na pasta <code>Archives</code> do jogo. Não testamos em consoles nem nas versões episódicas antigas.</p></details>
-    <details><summary>Por que algumas falas continuam em inglês?</summary><p>São 252 arquivos: 160 linhas que não têm fala em PT oficial no jogo (anotações de roteiro/textos que não são falados) + ~92 efeitos e grunhidos não-diálogo. Todas as falas de verdade do Episódio 1 (2.703) estão dubladas.</p></details>
-    <details><summary>Vai ter o Episódio 2 e a temporada inteira?</summary><p>A ideia é lançar primeiro uma demo (Ep. 01) e, se a comunidade curtir e aparecer apoio, seguir pro Episódio 2 (v0.2.0) e depois pro resto da 1ª temporada. Anúncios e votações no Discord.</p></details>
-    <details><summary>As legendas do jogo mudaram?</summary><p>Não. O mod substitui só o áudio de voz, e as legendas oficiais em PT-BR continuam iguais. Em ~15 falas bem curtas o texto falado foi levemente adaptado pro tempo/pronúncia, mas o sentido é o mesmo e a legenda não muda.</p></details>
-    <details><summary>Como foi feito?</summary><p>Direção de vozes em PT-BR personagem por personagem, 2.703 falas produzidas, pós-processamento (corte de silêncio, encaixe de duração, volume), QA automático com reconhecimento de fala (faster-whisper), encode FSB5 e montagem do archive <code>.ttarch2</code>. Pipeline própria do projeto.</p></details>
-    <details><summary>Posso ajudar? / Posso postar no meu canal ou grupo?</summary><p>Sim, e ajuda muito! Compartilhe os vídeos, baixe, comente, reporte falas estranhas e vote nas próximas vozes no Discord. Se você tem um canal/fórum, é só linkar a página do projeto.</p></details>
-    <details><summary>Achei um bug ou uma fala estranha. Onde aviso?</summary><p>Nas <a href="https://github.com/arclann/twd-dublagem-ptbr/issues" rel="noopener">issues do GitHub</a> ou no canal de bugs do <a href="https://discord.gg/CuZRJntUa2" rel="noopener">Discord</a>, diz o personagem, onde acontece e o que aconteceu, que entra na v0.1.x.</p></details>
+    <h2 class="sec">Dúvidas frequentes</h2>
+    <div class="faq-list">
+      <details open><summary>O que é este projeto?</summary><p>É uma dublagem em português brasileiro para <i>The Walking Dead: The Telltale Definitive Series</i>, o jogo nunca teve dublagem (só legendas em PT-BR). Cada fala é encaixada no tempo e no volume da original.</p></details>
+      <details><summary>Funciona em console, celular ou na versão antiga da Telltale?</summary><p>Não. Só funciona na versão de PC/Steam do <i>Definitive Series</i>, substituindo um arquivo na pasta <code>Archives</code> do jogo. Não testamos em consoles nem nas versões episódicas antigas.</p></details>
+      <details><summary>Por que algumas falas continuam em inglês?</summary><p>São 252 arquivos: 160 linhas que não têm fala em PT oficial no jogo (anotações de roteiro/textos que não são falados) + ~92 efeitos e grunhidos não-diálogo. Todas as falas de verdade do Episódio 1 (2.703) estão dubladas.</p></details>
+      <details><summary>Vai ter o Episódio 2 e a temporada inteira?</summary><p>A ideia é lançar primeiro uma demo (Ep. 01) e, se a comunidade curtir e aparecer apoio, seguir pro Episódio 2 (v0.2.0) e depois pro resto da 1ª temporada. Anúncios e votações no Discord.</p></details>
+      <details><summary>As legendas do jogo mudaram?</summary><p>Não. O mod substitui só o áudio de voz, e as legendas oficiais em PT-BR continuam iguais. Em ~15 falas bem curtas o texto falado foi levemente adaptado pro tempo/pronúncia, mas o sentido é o mesmo e a legenda não muda.</p></details>
+      <details><summary>Como foi feito?</summary><p>Direção de vozes em PT-BR personagem por personagem, 2.703 falas produzidas, pós-processamento (corte de silêncio, encaixe de duração, volume), QA automático com reconhecimento de fala (faster-whisper), encode FSB5 e montagem do archive <code>.ttarch2</code>. Pipeline própria do projeto.</p></details>
+      <details><summary>Posso ajudar? / Posso postar no meu canal ou grupo?</summary><p>Sim, e ajuda muito! Compartilhe os vídeos, baixe, comente, reporte falas estranhas e vote nas próximas vozes no Discord. Se você tem um canal/fórum, é só linkar a página do projeto.</p></details>
+      <details><summary>Achei um bug ou uma fala estranha. Onde aviso?</summary><p>Nas <a href="https://github.com/arclann/twd-dublagem-ptbr/issues" rel="noopener">issues do GitHub</a> ou no canal de bugs do <a href="https://discord.gg/CuZRJntUa2" rel="noopener">Discord</a>, diz o personagem, onde acontece e o que aconteceu, que entra na v0.1.x.</p></details>
+    </div>
   </div>
 </section>
 
