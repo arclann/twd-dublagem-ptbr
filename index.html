@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://arclann.github.io/twd-dublagem-ptbr/cover.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="900">
-<meta property="og:image:alt" content="Capa do TWD Dublagem BR: casa abandonada tomada pela vegetação com o título THE WALKING DEAD e DUBLADO EM PT-BR">
+<meta property="og:image:alt" content="Capa do TWD Dublagem BR: a fazenda dos Greene à noite, com o celeiro iluminado e o título THE WALKING DEAD - DUBLADO EM PT-BR">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TWD Dublagem BR - The Walking Dead da Telltale em PT-BR">
@@ -79,6 +79,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0c0b;border-bottom:1px sol
 .menu{display:none;position:relative}
 .menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;border:1px solid var(--line2);border-radius:5px;background:var(--panel);font-weight:600;font-size:15px;color:var(--txt)}
 .menu summary::-webkit-details-marker{display:none}
+.menu summary::before{content:none}
 .menu summary::after{content:"+";margin-left:8px;color:var(--amber2);font-family:"Barlow Condensed",sans-serif;font-size:18px;line-height:1}
 .menu[open] summary::after{content:"-"}
 .menu-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:60;min-width:220px;background:#0c0f0d;border:1px solid var(--line2);border-radius:6px;padding:6px;display:grid;gap:2px}
@@ -116,6 +117,27 @@ header{position:sticky;top:0;z-index:50;background:#0a0c0b;border-bottom:1px sol
 .texture::before{content:"";position:absolute;inset:0;background:url("bg-texture.jpg") center/cover no-repeat;opacity:.42;pointer-events:none}
 .texture::after{content:"";position:absolute;inset:0;background:rgba(10,13,11,.86);pointer-events:none}
 .texture>.wrap{position:relative;z-index:1}
+
+/* VÍDEO DE LANÇAMENTO */
+.video-frame{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--line2);border-radius:4px;overflow:hidden}
+.video-frame picture,.video-frame img{display:block;width:100%;height:100%}
+.video-frame img{object-fit:cover}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:80px;height:80px;border-radius:50%;background:var(--amber);color:#181008;display:flex;align-items:center;justify-content:center;transition:background-color .15s ease,transform .15s ease}
+.video-play:hover{background:var(--amber2);transform:translate(-50%,-50%) scale(1.05)}
+.video-play svg{display:block;margin-left:4px}
+.video-meta{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;padding:10px 2px 0;font-size:13.5px;color:var(--dim)}
+.video-meta a{color:var(--muted)}
+.video-meta a:hover{color:var(--txt)}
+
+/* CENAS DO JOGO */
+.scenes-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.scene{margin:0}
+.scene img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line2);border-radius:4px;background:var(--panel)}
+.scene figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding:9px 2px 0;font-size:14.5px;color:var(--muted)}
+.scene figcaption b{color:var(--txt);font-weight:600}
+.scene figcaption span{font-size:13px;color:var(--dim)}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 
 /* DEMO / CAPA */
 .teaser{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:36px;align-items:start}
@@ -216,6 +238,7 @@ footer a{color:#d6d1c4}
   .steps{grid-template-columns:repeat(2,1fr)}
   .dl-card{grid-template-columns:1fr;padding:24px;gap:22px}
   .support{padding:24px}
+  .scenes-grid{gap:22px}
 }
 @media(max-width:760px){
   .stats-grid{grid-template-columns:repeat(2,1fr)}
@@ -225,6 +248,7 @@ footer a{color:#d6d1c4}
   .stat:last-child{grid-column:span 2;border-left:0}
   .cast-grid{grid-template-columns:repeat(2,1fr);gap:0 18px}
   .info-grid{grid-template-columns:1fr;gap:22px}
+  .scenes-grid{grid-template-columns:1fr;gap:24px}
 }
 @media(max-width:560px){
   section{padding:56px 0}
@@ -233,6 +257,8 @@ footer a{color:#d6d1c4}
   .steps{grid-template-columns:1fr;gap:18px}
   .hero h1{font-size:clamp(40px,11.5vw,58px)}
   .hero-in{padding:190px 0 46px}
+  .video-play{width:64px;height:64px}
+  .video-play svg{width:24px;height:24px}
   .cta-row .btn{flex:1 1 100%}
   .cover-frame figcaption{flex-direction:column;gap:2px}
   .cast-grid{grid-template-columns:1fr}
@@ -255,13 +281,14 @@ footer a{color:#d6d1c4}
 </head>
 <body>
 
-<div class="announce"><b>Dublagem PT-BR</b> · demo do Ep. 1 em breve · <a href="#demo">saiba mais</a></div>
+<div class="announce"><b>Dublagem PT-BR</b> · vídeo de lançamento no ar · <a href="https://youtu.be/ZQE__v_2txs" rel="noopener">assistir</a></div>
 
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top"><img src="avatar.png" alt="Logo TWD Dublagem BR" width="40" height="40"><span>TWD <b>DUBLAGEM</b> BR</span></a>
     <nav class="nav-links" aria-label="Navegação">
-      <a href="#demo">Demo</a>
+      <a href="#video">Vídeo</a>
+      <a href="#cenas">Cenas</a>
       <a href="#baixar">Baixar</a>
       <a href="#instalar">Instalar</a>
       <a href="#elenco">Elenco</a>
@@ -274,7 +301,8 @@ footer a{color:#d6d1c4}
       <details class="menu">
         <summary>Menu</summary>
         <nav class="menu-panel" aria-label="Menu">
-          <a href="#demo">Demo</a>
+          <a href="#video">Vídeo</a>
+          <a href="#cenas">Cenas</a>
           <a href="#baixar">Baixar</a>
           <a href="#instalar">Instalar</a>
           <a href="#elenco">Elenco</a>
@@ -302,7 +330,7 @@ footer a{color:#d6d1c4}
         <h1>The Walking Dead<br><em>agora em PT-BR.</em></h1>
         <p class="lead">O jogo nunca teve dublagem em português, só legenda. Então o projeto fez: o <b>Episódio 1 (“Um Novo Dia”)</b> inteiro dublado em PT-BR, com <b>2.703 falas</b> e <b>27 vozes</b>. Grátis, com instalação em 2 minutos.</p>
         <div class="cta-row">
-          <a class="btn btn-primary btn-big" href="https://www.youtube.com/@twddublagembr" rel="noopener">Ver no YouTube</a>
+          <a class="btn btn-primary btn-big" href="https://youtu.be/ZQE__v_2txs" rel="noopener">Ver o vídeo de lançamento</a>
           <a class="btn btn-ghost btn-big" href="#elenco">Elenco de vozes</a>
         </div>
         <p class="cta-note">Windows · PC/Steam · <b>download em breve</b></p>
@@ -321,25 +349,98 @@ footer a{color:#d6d1c4}
   </div>
 </div>
 
+<!-- VÍDEO DE LANÇAMENTO -->
+<section id="video">
+  <div class="wrap">
+    <h2 class="sec">Vídeo de lançamento</h2>
+    <p class="sec-sub">O Episódio 1 (“Um Novo Dia”) inteiro dublado em PT-BR: 2.703 falas, 27 vozes, cada fala encaixada no tempo e no volume da original. O vídeo de lançamento já está no ar, e o download sai em breve.</p>
+    <div class="video-frame" data-video-id="ZQE__v_2txs">
+      <picture>
+        <source srcset="video-poster.webp" type="image/webp">
+        <img src="video-poster.jpg" alt="A fazenda dos Greene de dia, com a casa, o celeiro vermelho e Lee e Kenny perto da caminhonete" width="1600" height="900" loading="lazy" decoding="async">
+      </picture>
+      <a class="video-play" href="https://youtu.be/ZQE__v_2txs" rel="noopener" aria-label="Assistir ao vídeo de lançamento no YouTube">
+        <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+      </a>
+    </div>
+    <div class="video-meta">
+      <span>Ep. 101 · Um Novo Dia · 2:30</span>
+      <span><a href="https://youtu.be/ZQE__v_2txs" rel="noopener">Abrir no YouTube</a> · <a href="https://www.youtube.com/@twddublagembr" rel="noopener">Canal no YouTube</a></span>
+    </div>
+  </div>
+</section>
+
+<!-- CENAS DO JOGO -->
+<section id="cenas" class="alt">
+  <div class="wrap">
+    <h2 class="sec">Cenas do Episódio 1</h2>
+    <p class="sec-sub">Do jogo para o site: a casa da Clementine, a fazenda dos Greene, a farmácia em Macon e outros lugares do “Um Novo Dia”, os mesmos que você vai reencontrar com as vozes em PT-BR.</p>
+    <div class="scenes-grid">
+      <figure class="scene">
+        <picture>
+          <source srcset="scene-bairro.webp" type="image/webp">
+          <img src="scene-bairro.jpg" alt="Vista aérea da casa da Clementine e do bairro dela ao pôr do sol, no Episódio 1 de The Walking Dead" width="960" height="540" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>A casa da Clementine</b><span>O bairro dela, visto de cima</span></figcaption>
+      </figure>
+      <figure class="scene">
+        <picture>
+          <source srcset="scene-lee-clem.webp" type="image/webp">
+          <img src="scene-lee-clem.jpg" alt="Lee conversando com Clementine dentro da casa dela, no Episódio 1 de The Walking Dead" width="960" height="540" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>Lee e Clementine</b><span>Dentro da casa dela</span></figcaption>
+      </figure>
+      <figure class="scene">
+        <picture>
+          <source srcset="scene-fazenda.webp" type="image/webp">
+          <img src="scene-fazenda.jpg" alt="Katjaa, Duck, Kenny, Lee e Clementine em frente ao celeiro vermelho da fazenda dos Greene, no Episódio 1" width="960" height="540" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>A fazenda dos Greene</b><span>Katjaa, Duck, Kenny, Lee e Clementine</span></figcaption>
+      </figure>
+      <figure class="scene">
+        <picture>
+          <source srcset="scene-duck-clem.webp" type="image/webp">
+          <img src="scene-duck-clem.jpg" alt="Duck e Clementine ao lado da caminhonete, ao pôr do sol, na fazenda dos Greene" width="960" height="540" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>Duck e Clementine</b><span>Na fazenda, ao pôr do sol</span></figcaption>
+      </figure>
+      <figure class="scene">
+        <picture>
+          <source srcset="scene-policial.webp" type="image/webp">
+          <img src="scene-policial.jpg" alt="O policial dirigindo a viatura com Lee no banco de trás, no começo do Episódio 1 de The Walking Dead" width="960" height="540" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>O policial e Lee</b><span>O começo do episódio</span></figcaption>
+      </figure>
+      <figure class="scene">
+        <picture>
+          <source srcset="scene-farmacia.webp" type="image/webp">
+          <img src="scene-farmacia.jpg" alt="A fachada da farmácia em Macon à noite, com a placa vermelha de DRUGS e walkers na rua" width="960" height="540" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>A farmácia em Macon</b><span>A cidade à noite</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- DEMO / TEASER -->
 <section id="demo">
   <div class="wrap">
     <h2 class="sec">O que vem na demo</h2>
-    <p class="sec-sub">O Episódio 1 (“Um Novo Dia”) inteiro dublado em PT-BR: 2.703 falas, 27 vozes, cada fala encaixada no tempo e no volume da original. O projeto está em finalização, e enquanto o download e os primeiros vídeos não saem, dá uma olhada nas vozes e nas falas mais marcantes.</p>
+    <p class="sec-sub">O Episódio 1 (“Um Novo Dia”) inteiro dublado em PT-BR: 2.703 falas, 27 vozes, cada fala encaixada no tempo e no volume da original. O vídeo de lançamento mostra a dublagem em ação; o download sai em breve.</p>
     <div class="teaser">
       <figure class="cover-frame">
         <picture>
           <source srcset="cover.webp" type="image/webp">
-          <img src="cover.jpg" alt="Capa do TWD Dublagem BR: uma casa abandonada escondida pela vegetação, com o título THE WALKING DEAD e a chamada DUBLADO EM PT-BR" width="1600" height="900" decoding="async">
+          <img src="cover.jpg" alt="Capa do TWD Dublagem BR: a fazenda dos Greene à noite, com o celeiro iluminado e o título THE WALKING DEAD - DUBLADO EM PT-BR" width="1600" height="900" decoding="async">
         </picture>
         <figcaption><span>Ep. 101 · Um Novo Dia</span><span>Capa TWD Dublagem BR</span></figcaption>
       </figure>
       <div class="teaser-side">
         <div class="audio-box">
-          <b>Em breve: vídeo de lançamento e download</b>
-          <p class="note">Segue o canal no YouTube e entra no Discord pra saber primeiro quando a demo sair.</p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
-            <a class="btn btn-primary btn-sm" href="https://www.youtube.com/@twddublagembr" rel="noopener">Ver no YouTube</a>
+          <b>Vídeo de lançamento no ar · download em breve</b>
+          <p class="note">Assiste ao vídeo e entra no Discord pra saber primeiro quando a demo sair.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary btn-sm" href="https://youtu.be/ZQE__v_2txs" rel="noopener">Ver o vídeo</a>
             <a class="btn btn-ghost btn-sm" href="https://discord.gg/CuZRJntUa2" rel="noopener">Entrar no Discord</a>
           </div>
         </div>
@@ -455,7 +556,7 @@ footer a{color:#d6d1c4}
     <h2 class="sec">Changelog &amp; roadmap</h2>
     <p class="sec-sub">Cada atualização sai com versão e changelog (GitHub Releases + post fixado no Discord).</p>
     <ul class="tl">
-      <li class="done"><h3><span>v0.1.0</span>Em breve - DEMO: Ep. 101 “Um Novo Dia”</h3><p>2.703 falas dubladas (100% do Ep. 01), 27 vozes, QA automático por reconhecimento de fala (2.703/2.703 aprovadas), legendas oficiais preservadas. Download em breve, acompanhe no <a href="https://github.com/arclann/twd-dublagem-ptbr/releases" rel="noopener">GitHub Releases</a>.</p></li>
+      <li class="done"><h3><span>v0.1.0</span>Em breve - DEMO: Ep. 101 “Um Novo Dia”</h3><p>Vídeo de lançamento já no ar. 2.703 falas dubladas (100% do Ep. 01), 27 vozes, QA automático por reconhecimento de fala (2.703/2.703 aprovadas), legendas oficiais preservadas. Download em breve, acompanhe no <a href="https://github.com/arclann/twd-dublagem-ptbr/releases" rel="noopener">GitHub Releases</a>.</p></li>
       <li><h3><span>v0.1.x</span>Correções pontuais</h3><p>Retoques em falas/vozes específicas conforme o feedback da comunidade. Manda a sua no Discord ou nas issues.</p></li>
       <li><h3><span>v0.2.0</span>Episódio 102 “Grito de Socorro”</h3><p>Próxima demo, só se a v0.1.0 bombar! Participa da votação das novas vozes no Discord.</p></li>
       <li><h3><span>v1.0.0</span>1ª temporada completa</h3><p>Os 6 episódios, se o projeto continuar de vento em popa.</p></li>
@@ -514,12 +615,31 @@ footer a{color:#d6d1c4}
         <div>© <span id="ano"></span> TWD Dublagem BR</div>
       </div>
     </div>
-    <p class="foot-credits">Fotografias: TheDoctorWho e B137 (CC BY-SA 4.0, via Wikimedia Commons), com recortes e tratamento de cor próprios. <a href="LEIA-ME.md" rel="noopener">Créditos e licenças no LEIA-ME</a>.</p>
+    <p class="foot-credits">Cenas e capa: imagens de The Walking Dead: The Telltale Definitive Series (Ep. 101 “Um Novo Dia”), com recortes, tratamento de cor e tipografia próprios. <a href="LEIA-ME.md" rel="noopener">Créditos das imagens no LEIA-ME</a>.</p>
   </div>
 </footer>
 
 <script>
 document.getElementById('ano').textContent = new Date().getFullYear();
+document.querySelectorAll('.menu-panel a').forEach(function(a){
+  a.addEventListener('click', function(){ var m = a.closest('details'); if (m) m.open = false; });
+});
+document.querySelectorAll('.video-frame').forEach(function(box){
+  var id = box.getAttribute('data-video-id');
+  var link = box.querySelector('.video-play');
+  if (!id || !id.match(/^[A-Za-z0-9_-]{6,}$/) || !link) return;
+  link.addEventListener('click', function(ev){
+    if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    ev.preventDefault();
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    iframe.title = 'Vídeo de lançamento - The Walking Dead em PT-BR';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.allowFullscreen = true;
+    box.replaceChildren(iframe);
+    iframe.focus();
+  });
+});
 </script>
 </body>
 </html>

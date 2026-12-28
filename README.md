@@ -27,13 +27,15 @@ Detalhes completos: [LEIA-ME.md](LEIA-ME.md) · histórico de versões: [CHANGEL
 ## 📁 Arquivos do repositório
 
 - `index.html` - site do projeto (GitHub Pages); fonte em `work/release/site/index.template.html` + `fill_site.py` + `links.json`
-- `hero.jpg` / `hero.webp` - banner principal (fundo do topo)
-- `cover.jpg` / `cover.webp` - imagem de capa usada na seção Demo e nas prévias de link (`og:image`)
-- `bg-texture.jpg` - textura discreta de fundo (seção de download e rodapé)
+- `hero.jpg` / `hero.webp` - fundo do topo: a casa da Clementine em duotone osso/oliva/âmbar
+- `cover.jpg` / `cover.webp` - capa da seção Demo e prévia de link (`og:image`): a fazenda dos Greene à noite com tipografia própria
+- `video-poster.jpg` / `video-poster.webp` - pôster do player do vídeo de lançamento (a fazenda dos Greene de dia)
+- `scene-bairro`, `scene-lee-clem`, `scene-fazenda`, `scene-duck-clem`, `scene-policial`, `scene-farmacia` (`.jpg` / `.webp`) - cenas do Ep. 101 na galeria "Cenas do Episódio 1"
+- `bg-texture.jpg` - textura discreta de fundo (seção de download)
 - `fonts/` - Dead Font Walking (Chequered Ink, 100% Free, títulos principais) + Barlow e Barlow Condensed (SIL OFL 1.1) e licenças
-- `avatar.png`, `banner.jpg` (novo banner fotográfico do canal, feito por `make_visuals.py`), `thumb.jpg`, `short_cover.jpg` - artes do canal/YouTube (o site usa o avatar e as novas imagens acima)
+- `avatar.png`, `banner.jpg` (banner do canal no YouTube, feito por `make_visuals.py`), `thumb.jpg`, `short_cover.jpg` - artes do canal/YouTube (o site usa o avatar e as imagens acima)
 - `LEIA-ME.md`, `CHANGELOG.md`, `README.md`
 
 ## 🖼️ Créditos das imagens
 
-As fotos do site são do Wikimedia Commons, licenciadas em **CC BY-SA 4.0**, e receberam recortes, tratamento de cor e (na capa) tipografia própria. Veja os detalhes e links em [LEIA-ME.md](LEIA-ME.md#créditos-das-imagens). As imagens adaptadas (`hero.jpg`, `hero.webp`, `cover.jpg`, `cover.webp`, `bg-texture.jpg`) são compartilhadas sob a mesma licença CC BY-SA 4.0; as fontes estão sob SIL Open Font License 1.1.
+As imagens do site são capturas e artes de *The Walking Dead: The Telltale Definitive Series* (Ep. 101 "Um Novo Dia"), baixadas das galerias do Walking Dead Wiki (Fandom), com recortes, tratamento de cor e tipografia própria na capa. O banner do canal (`banner.jpg`) usa a foto "Shamrock, OK - Abandoned Gas", de TheDoctorWho, **CC BY-SA 4.0** (Wikimedia Commons). Detalhes e links de cada imagem em [LEIA-ME.md](LEIA-ME.md#créditos-das-imagens). As fontes estão sob SIL Open Font License 1.1 (e Dead Font Walking, licença "100% Free").

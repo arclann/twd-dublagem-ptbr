@@ -71,11 +71,18 @@ O que é: dublagem em português brasileiro para o Episódio 1 da 1ª temporada 
 
 ## Créditos das imagens
 
-As fotografias usadas no site são de autores do Wikimedia Commons, sob a licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), e receberam recortes, tratamento de cor e, na capa, tipografia própria:
+As imagens do site são capturas e artes de *The Walking Dead: The Telltale Definitive Series* (Ep. 101 "Um Novo Dia"), baixadas das galerias do Walking Dead Wiki (Fandom) e editadas pelo projeto: recortes 16:9, duotone/tratamento de cor, vinheta, grão e tipografia própria na capa (Dead Font Walking e Barlow/Barlow Condensed).
 
-- **Posto de gasolina no topo do site (`hero.jpg` / `hero.webp`) e no banner do YouTube (`banner.jpg`):** adaptação de ["Shamrock, OK - Abandoned Gas"](https://commons.wikimedia.org/wiki/File:Shamrock,_OK_-_Abandoned_Gas.jpg), por **TheDoctorWho**, CC BY-SA 4.0. Alterações: recorte 16:9, duotone, vinheta, grão, suavização e escurecimento central no banner, e tipografia própria (Dead Font Walking e Barlow Condensed).
-- **Casa tomada pela vegetação (capa `cover.jpg` / `cover.webp` e textura `bg-texture.jpg`):** adaptação de ["Abandoned farmhouse, overgrown"](https://commons.wikimedia.org/wiki/File:Abandoned_farmhouse,_overgrown.jpg), por **B137**, CC BY-SA 4.0. Alterações: recorte, dessaturação, tratamento de cor, vinheta, grão e tipografia na capa (Barlow Condensed).
-
-As imagens adaptadas (`hero.jpg`, `hero.webp`, `cover.jpg`, `cover.webp`, `bg-texture.jpg`, `banner.jpg`) são compartilhadas sob a mesma licença **CC BY-SA 4.0**. Para reutilizá-las, mantenha os créditos acima, a licença e a indicação de alterações.
+- **Topo do site (`hero.jpg` / `hero.webp`) e textura (`bg-texture.jpg`):** ["Clementine's House Definitive"](https://walkingdead.fandom.com/wiki/File:Clementine%27s_House_Definitive.jpg), a casa da Clementine e o quintal dela (treehouse e piscina vazia), espelhada e em duotone osso/oliva/âmbar; a textura usa um recorte da copa das árvores.
+- **Capa (`cover.jpg` / `cover.webp`):** ["GFF Definitive"](https://walkingdead.fandom.com/wiki/File:GFF_Definitive.jpg), a fazenda dos Greene à noite com o celeiro iluminado, com tipografia própria.
+- **Pôster do vídeo (`video-poster.jpg` / `video-poster.webp`):** ["WDG Greene Farm"](https://walkingdead.fandom.com/wiki/File:WDG_Greene_Farm.png), a fazenda dos Greene de dia.
+- **Galeria de cenas (`scene-*.jpg` / `scene-*.webp`):**
+  ["Clementine Neighborhood"](https://walkingdead.fandom.com/wiki/File:Clementine_Neighborhood.jpg) (a casa da Clementine vista de cima),
+  ["LeeandClem"](https://walkingdead.fandom.com/wiki/File:LeeandClem.jpg) (Lee e Clementine dentro da casa),
+  ["Episodio 1 cap 02"](https://walkingdead.fandom.com/wiki/File:Episodio_1_cap_02.jpg) (o grupo na fazenda dos Greene),
+  ["AND Clem Duck"](https://walkingdead.fandom.com/wiki/File:AND_Clem_Duck.png) (Duck e Clementine),
+  ["AND Lee and The Police Officer"](https://walkingdead.fandom.com/wiki/File:AND_Lee_and_The_Police_Officer.jpg) (o policial e Lee) e
+  ["AND Drugstore Herd"](https://walkingdead.fandom.com/wiki/File:AND_Drugstore_Herd.png) (a farmácia em Macon à noite).
+- **Banner do canal no YouTube (`banner_youtube.jpg` / `banner.jpg`):** única imagem ainda baseada em foto: adaptação de ["Shamrock, OK - Abandoned Gas"](https://commons.wikimedia.org/wiki/File:Shamrock,_OK_-_Abandoned_Gas.jpg), por **TheDoctorWho**, licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons. Alterações: recorte 16:9, duotone, vinheta, grão, fundo suavizado e escurecido no centro, e tipografia própria. Essa versão adaptada do banner é compartilhada sob a mesma licença **CC BY-SA 4.0**: para reutilizá-la, mantenha o crédito, a licença e a indicação de alterações.
 
 **Fontes:** os títulos principais usam **Dead Font Walking**, de Chequered Ink ([DaFont](https://www.dafont.com/dead-font-walking.font), licença "100% Free", nota do autor "Free for all use!"); como a fonte tem só caracteres ASCII, acentos caem no fallback Barlow Condensed. O restante do site usa **Barlow** e **Barlow Condensed** (licença **SIL Open Font License 1.1**). Arquivos e licenças ficam em `fonts/`.
