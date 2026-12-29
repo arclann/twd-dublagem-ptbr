@@ -30,6 +30,7 @@
 @font-face{font-family:"Barlow";src:url("fonts/Barlow-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
 
 :root{
+  color-scheme:dark;
   --bg:#090b0a; --bg2:#0e110f; --panel:#111511; --panel-hi:#161b15;
   --line:rgba(236,229,214,.14); --line2:rgba(236,229,214,.26);
   --txt:#efe9dc; --muted:#b7b3a5; --dim:#8f8c7f;
@@ -39,7 +40,8 @@
   --max:1140px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
+html{scroll-behavior:smooth;scroll-padding-top:88px;scrollbar-color:rgba(236,229,214,.28) #0b0d0c}
+::selection{background:var(--amber);color:#181008}
 body{margin:0;background-color:var(--bg);background-image:var(--noise);color:var(--txt);font-family:"Barlow","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased}
 p{text-wrap:pretty}
 a{color:var(--amber2);text-decoration:none}
@@ -76,6 +78,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0c0b;border-bottom:1px sol
 .nav-links{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
 .nav-links a{color:var(--muted);font-size:15px;font-weight:600;padding:10px 11px;border-radius:4px;transition:color .15s ease}
 .nav-links a:hover{color:var(--txt);text-decoration:none}
+.nav-links a.is-active{color:var(--txt);box-shadow:inset 0 -2px 0 var(--amber)}
 .nav-actions{display:flex;align-items:center;gap:8px}
 .menu{display:none;position:relative}
 .menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;border:1px solid var(--line2);border-radius:4px;background:var(--panel);font-weight:600;font-size:15px;color:var(--txt)}
@@ -86,6 +89,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0c0b;border-bottom:1px sol
 .menu-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:60;min-width:220px;background:#0c0f0d;border:1px solid var(--line2);border-radius:4px;padding:6px;display:grid;gap:2px;box-shadow:0 24px 48px -12px rgba(0,0,0,.55)}
 .menu-panel a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:4px;color:var(--txt);font-size:15.5px;font-weight:600}
 .menu-panel a:hover{background:var(--panel);text-decoration:none}
+.menu-panel a.is-active{color:var(--amber2)}
 
 /* HERO */
 .hero{padding:0;border-bottom:1px solid var(--line);background:#070908}
@@ -152,7 +156,8 @@ html.motion [data-reveal].is-in{opacity:1;transform:none}
 .video-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:80px;height:80px;border-radius:50%;background:var(--amber);color:#181008;display:flex;align-items:center;justify-content:center;transition:background-color .15s ease}
 .video-play:hover{background:var(--amber2)}
 .video-play svg{display:block;margin-left:4px}
-.video-meta{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;padding:10px 2px 0;font-size:13.5px;color:var(--dim)}
+.video-meta{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding:10px 2px 0;font-size:13.5px;color:var(--dim)}
+.video-meta>span{display:flex;flex-wrap:wrap;gap:2px 18px}
 .video-meta a{color:var(--muted)}
 .video-meta a:hover{color:var(--txt)}
 
@@ -305,7 +310,7 @@ footer a{color:#d6d1c4}
 </head>
 <body>
 
-<div class="announce"><b>Dublagem PT-BR</b> · vídeo de lançamento no ar · <a href="https://youtu.be/ZQE__v_2txs" rel="noopener">assistir</a></div>
+<div class="announce"><b>Dublagem PT-BR</b>: vídeo de lançamento no ar. <a href="https://youtu.be/ZQE__v_2txs" rel="noopener">Assistir</a></div>
 
 <header>
   <div class="wrap nav">
@@ -357,19 +362,19 @@ footer a{color:#d6d1c4}
           <a class="btn btn-primary btn-big" href="https://youtu.be/ZQE__v_2txs" rel="noopener">Ver o vídeo de lançamento</a>
           <a class="btn btn-ghost btn-big" href="#elenco">Elenco de vozes</a>
         </div>
-        <p class="cta-note">Windows · PC/Steam · <b>download em breve</b></p>
+        <p class="cta-note">Para PC (Windows/Steam), <b>download em breve</b></p>
       </div>
     </div>
   </div>
 </section>
 
-<div class="stats" data-count-group>
+<div class="stats">
   <div class="wrap stats-grid">
-    <div class="stat"><b><span class="stat-val" data-count="2703" data-int="1">2.703</span></b><span>falas dubladas</span></div>
-    <div class="stat"><b><span class="stat-val" data-count="27">27</span></b><span>vozes no elenco</span></div>
-    <div class="stat"><b><span class="stat-val" data-count="100">100</span>%</b><span>do Ep. 01</span></div>
-    <div class="stat"><b><span class="stat-val" data-count="87">87</span> MB</b><span>tamanho do mod</span></div>
-    <div class="stat"><b><span class="stat-val" data-count="2">2</span> min</b><span>pra instalar</span></div>
+    <div class="stat"><b>2.703</b><span>falas dubladas</span></div>
+    <div class="stat"><b>27</b><span>vozes no elenco</span></div>
+    <div class="stat"><b>100%</b><span>do Ep. 01</span></div>
+    <div class="stat"><b>87 MB</b><span>tamanho do mod</span></div>
+    <div class="stat"><b>2 min</b><span>pra instalar</span></div>
   </div>
 </div>
 
@@ -396,8 +401,8 @@ footer a{color:#d6d1c4}
       </a>
     </div>
     <div class="video-meta">
-      <span>Ep. 101 · Um Novo Dia · 2:30</span>
-      <span><a href="https://youtu.be/ZQE__v_2txs" rel="noopener">Abrir no YouTube</a> · <a href="https://www.youtube.com/@twddublagembr" rel="noopener">Canal no YouTube</a></span>
+      <span><span>Ep. 101</span><span>“Um Novo Dia”</span><span>2:30</span></span>
+      <span><a href="https://youtu.be/ZQE__v_2txs" rel="noopener">Abrir no YouTube</a><a href="https://www.youtube.com/@twddublagembr" rel="noopener">Canal no YouTube</a></span>
     </div>
   </div>
 </section>
@@ -465,12 +470,12 @@ footer a{color:#d6d1c4}
           <source srcset="cover.webp" type="image/webp">
           <img src="cover.jpg" alt="Capa do TWD Dublagem BR: a fazenda dos Greene à noite, com o celeiro iluminado e o título THE WALKING DEAD - DUBLADO EM PT-BR" width="1600" height="900" decoding="async">
         </picture>
-        <figcaption><span>Ep. 101 · Um Novo Dia</span><span>Capa TWD Dublagem BR</span></figcaption>
+        <figcaption><span>Ep. 101, “Um Novo Dia”</span><span>Capa TWD Dublagem BR</span></figcaption>
       </figure>
       <div class="teaser-side">
         <div class="audio-box">
-          <b>Vídeo de lançamento no ar · download em breve</b>
-          <p class="note">Assiste ao vídeo e entra no Discord pra saber primeiro quando a demo sair.</p>
+          <b>Vídeo de lançamento no ar</b>
+          <p class="note">O download da demo sai em breve: entra no Discord pra saber primeiro.</p>
           <div class="btn-row">
             <a class="btn btn-primary btn-sm" href="https://youtu.be/ZQE__v_2txs" rel="noopener">Ver o vídeo</a>
             <a class="btn btn-ghost btn-sm" href="https://discord.gg/CuZRJntUa2" rel="noopener">Entrar no Discord</a>
@@ -496,8 +501,8 @@ footer a{color:#d6d1c4}
     <p class="sec-sub">O mod é um único arquivo (<code>.ttarch2</code>): substitui só o áudio de voz do Episódio 1. O resto do jogo, e as legendas oficiais em PT-BR, ficam intactos. <b>O download ainda não foi liberado: sai em breve nesta página e no GitHub Releases.</b></p>
     <div class="dl-card">
       <div>
-        <h3>The Walking Dead: Telltale Definitive Series - Dublagem PT-BR (Ep. 01) · v0.1.0</h3>
-        <p class="note" style="margin-bottom:12px">Demo · patch de vozes PT-BR · para PC (Windows/Steam) · lançamento em breve</p>
+        <h3>The Walking Dead: Telltale Definitive Series, dublagem PT-BR do Ep. 01 (v0.1.0)</h3>
+        <p class="note" style="margin-bottom:12px">Demo para PC (Windows/Steam): patch de vozes em PT-BR, lançamento em breve.</p>
         <div class="cta-row" style="margin-top:4px">
           <span class="btn btn-ghost btn-big" aria-disabled="true">Download em breve</span>
           <a class="btn btn-ghost btn-big" href="https://github.com/arclann/twd-dublagem-ptbr/releases" rel="noopener">Acompanhar no GitHub Releases</a>
@@ -677,6 +682,33 @@ document.querySelectorAll('.video-frame').forEach(function(box){
   var ready = function(){ d.classList.add('fonts-ready'); };
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(ready);
   setTimeout(ready, 1200);
+
+  // link da seção visível no menu (desktop e mobile)
+  var navMap = {};
+  document.querySelectorAll('.nav-links a[href^="#"], .menu-panel a[href^="#"]').forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    (navMap[id] = navMap[id] || []).push(a);
+  });
+  var navSecs = Object.keys(navMap).map(function(id){ return { id: id, el: document.getElementById(id) }; }).filter(function(x){ return x.el; });
+  var activeId = '', navTick = false;
+  var setActive = function(){
+    navTick = false;
+    var pos = window.scrollY + 140, current = '';
+    for (var i = 0; i < navSecs.length; i++) { if (navSecs[i].el.offsetTop <= pos) current = navSecs[i].id; }
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4 && navSecs.length) current = navSecs[navSecs.length - 1].id;
+    if (current === activeId) return;
+    activeId = current;
+    navSecs.forEach(function(x){
+      navMap[x.id].forEach(function(a){
+        if (x.id === current) { a.classList.add('is-active'); a.setAttribute('aria-current', 'location'); }
+        else { a.classList.remove('is-active'); a.removeAttribute('aria-current'); }
+      });
+    });
+  };
+  window.addEventListener('scroll', function(){ if (!navTick) { navTick = true; requestAnimationFrame(setActive); } }, { passive: true });
+  window.addEventListener('resize', setActive);
+  setActive();
+
   if (!motion) return;
 
   // revelação suave das mídias ao entrar na tela
@@ -692,31 +724,6 @@ document.querySelectorAll('.video-frame').forEach(function(box){
     revealEls.forEach(function(el){ io.observe(el); });
   } else {
     revealEls.forEach(function(el){ el.classList.add('is-in'); });
-  }
-
-  // estatísticas contam ao aparecer
-  var group = document.querySelector('[data-count-group]');
-  if (group && 'IntersectionObserver' in window) {
-    var fmt = function(el, v){ var t = Math.round(v); return el.hasAttribute('data-int') ? t.toLocaleString('pt-BR') : String(t); };
-    var countIO = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (!e.isIntersecting) return;
-        countIO.unobserve(e.target);
-        e.target.querySelectorAll('.stat-val').forEach(function(el, i){
-          var to = parseFloat(el.getAttribute('data-count')) || 0;
-          var dur = 1300 + i * 70, delay = 220 + i * 80;
-          setTimeout(function(){
-            var t0 = performance.now();
-            requestAnimationFrame(function f(now){
-              var t = Math.min(1, (now - t0) / dur);
-              el.textContent = fmt(el, to * (1 - Math.pow(1 - t, 3)));
-              if (t < 1) requestAnimationFrame(f);
-            });
-          }, delay);
-        });
-      });
-    }, { threshold: 0.4 });
-    countIO.observe(group);
   }
 
   // manifesto: as palavras acendem conforme o scroll
