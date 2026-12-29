@@ -6,6 +6,7 @@
 <title>TWD Dublagem BR - The Walking Dead da Telltale dublado em PT-BR</title>
 <meta name="description" content="O Episódio 1 de The Walking Dead: The Telltale Definitive Series dublado em português brasileiro. Demo para PC/Steam.">
 <meta name="theme-color" content="#090b0a">
+<script>if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
 <meta property="og:title" content="TWD Dublagem BR - The Walking Dead da Telltale em PT-BR">
 <meta property="og:description" content="O jogo nunca teve dublagem em PT-BR... até agora. Demo do Episódio 1 dublada em PT-BR, para PC/Steam.">
 <meta property="og:image" content="https://arclann.github.io/twd-dublagem-ptbr/cover.jpg">
@@ -96,7 +97,9 @@ header{position:sticky;top:0;z-index:50;background:#0a0c0b;border-bottom:1px sol
   linear-gradient(180deg,rgba(7,9,8,.6) 0%,rgba(7,9,8,.04) 34%,rgba(7,9,8,.52) 80%,rgba(7,9,8,.95) 100%)}
 .hero-in{position:relative;z-index:2;padding:88px 0 64px}
 .hero-copy{max-width:800px}
-.hero h1{font-family:"Dead Font Walking","Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(46px,7.4vw,104px);line-height:.98;letter-spacing:.01em;margin:0 0 24px;color:#f4efe3;text-shadow:0 6px 28px rgba(0,0,0,.5)}
+.hero h1{font-family:"Dead Font Walking","Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(46px,7.4vw,104px);line-height:.98;letter-spacing:.01em;margin:0 0 24px;color:#f4efe3}
+.hero h1 .hl{display:block;overflow:hidden;padding:.08em .16em .12em;margin:-.08em -.16em -.12em;filter:drop-shadow(0 6px 16px rgba(0,0,0,.5))}
+.hero h1 .hl>span{display:block}
 .hero h1 em{font-style:normal;color:var(--amber2)}
 .hero p.lead{font-size:clamp(16.5px,1.55vw,19.5px);color:#d8d3c6;max-width:52ch;margin:0 0 28px;line-height:1.6}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
@@ -109,7 +112,30 @@ header{position:sticky;top:0;z-index:50;background:#0a0c0b;border-bottom:1px sol
 .stat{padding:24px 12px;text-align:center;border-left:1px solid var(--line)}
 .stat:first-child{border-left:0}
 .stat b{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1;color:var(--amber2);font-variant-numeric:tabular-nums}
-.stat span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
+.stat>span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
+
+/* MANIFESTO */
+.manifesto{padding-bottom:clamp(36px,4.5vw,64px)}
+.manifesto .statement{font-family:"Barlow",sans-serif;font-weight:600;font-size:clamp(26px,3.6vw,48px);line-height:1.22;letter-spacing:-.015em;color:var(--txt);max-width:980px;margin:0 0 28px;text-wrap:pretty}
+.manifesto .statement .hl{color:var(--amber2);font-style:normal}
+.manifesto .statement-sub{font-size:clamp(16px,1.35vw,19px);color:var(--muted);max-width:64ch;margin:0}
+
+/* MOVIMENTO (só com JS e sem reduced-motion) */
+@keyframes mlup{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@keyframes riseIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes settleZoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+html.motion .hero-media img{animation:settleZoom 2s cubic-bezier(.22,1,.36,1) both;animation-play-state:paused}
+html.motion .hero h1 .hl>span{animation:mlup 1s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(.2s + var(--i,0) * .14s);animation-play-state:paused}
+html.motion .hero p.lead{animation:riseIn .9s cubic-bezier(.22,1,.36,1) .64s both;animation-play-state:paused}
+html.motion .hero .cta-row{animation:riseIn .9s cubic-bezier(.22,1,.36,1) .8s both;animation-play-state:paused}
+html.motion .hero .cta-note{animation:riseIn .8s cubic-bezier(.22,1,.36,1) .94s both;animation-play-state:paused}
+html.motion.fonts-ready .hero-media img,
+html.motion.fonts-ready .hero h1 .hl>span,
+html.motion.fonts-ready .hero p.lead,
+html.motion.fonts-ready .hero .cta-row,
+html.motion.fonts-ready .hero .cta-note{animation-play-state:running}
+html.motion [data-reveal]{opacity:0;transform:translate3d(0,26px,0);transition:opacity .8s cubic-bezier(.22,1,.36,1) var(--d,0ms),transform .8s cubic-bezier(.22,1,.36,1) var(--d,0ms)}
+html.motion [data-reveal].is-in{opacity:1;transform:none}
 
 /* SEÇÕES */
 .alt{background-color:var(--bg2);background-image:var(--noise);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -325,7 +351,7 @@ footer a{color:#d6d1c4}
     </picture>
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <h1>The Walking Dead<br><em>agora em PT-BR.</em></h1>
+        <h1><span class="hl"><span style="--i:0">The Walking Dead</span></span><span class="hl"><span style="--i:1"><em>agora em PT-BR.</em></span></span></h1>
         <p class="lead">O jogo nunca teve dublagem em português, só legenda. Então o projeto fez: o <b>Episódio 1 (“Um Novo Dia”)</b> inteiro dublado em PT-BR, com <b>2.703 falas</b> e <b>27 vozes</b>. Grátis, com instalação em 2 minutos.</p>
         <div class="cta-row">
           <a class="btn btn-primary btn-big" href="https://youtu.be/ZQE__v_2txs" rel="noopener">Ver o vídeo de lançamento</a>
@@ -337,22 +363,30 @@ footer a{color:#d6d1c4}
   </div>
 </section>
 
-<div class="stats">
+<div class="stats" data-count-group>
   <div class="wrap stats-grid">
-    <div class="stat"><b>2.703</b><span>falas dubladas</span></div>
-    <div class="stat"><b>27</b><span>vozes no elenco</span></div>
-    <div class="stat"><b>100%</b><span>do Ep. 01</span></div>
-    <div class="stat"><b>87 MB</b><span>tamanho do mod</span></div>
-    <div class="stat"><b>2 min</b><span>pra instalar</span></div>
+    <div class="stat"><b><span class="stat-val" data-count="2703" data-int="1">2.703</span></b><span>falas dubladas</span></div>
+    <div class="stat"><b><span class="stat-val" data-count="27">27</span></b><span>vozes no elenco</span></div>
+    <div class="stat"><b><span class="stat-val" data-count="100">100</span>%</b><span>do Ep. 01</span></div>
+    <div class="stat"><b><span class="stat-val" data-count="87">87</span> MB</b><span>tamanho do mod</span></div>
+    <div class="stat"><b><span class="stat-val" data-count="2">2</span> min</b><span>pra instalar</span></div>
   </div>
 </div>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="manifesto" aria-label="Sobre a dublagem">
+  <div class="wrap">
+    <p class="statement" data-manifesto>O jogo nunca teve dublagem em português, só legenda. Então <em class="hl">27 vozes</em> dublaram o Episódio 1 inteiro: <em class="hl">2.703 falas</em>, cada uma no tempo e no volume da original.</p>
+    <p class="statement-sub">As legendas oficiais em PT-BR continuam as mesmas, e o resto do jogo fica intacto.</p>
+  </div>
+</section>
 
 <!-- VÍDEO DE LANÇAMENTO -->
 <section id="video">
   <div class="wrap">
     <h2 class="sec">Vídeo de lançamento</h2>
     <p class="sec-sub">O Episódio 1 (“Um Novo Dia”) inteiro dublado em PT-BR: 2.703 falas, 27 vozes, cada fala encaixada no tempo e no volume da original. O vídeo de lançamento já está no ar, e o download sai em breve.</p>
-    <div class="video-frame" data-video-id="ZQE__v_2txs">
+    <div class="video-frame" data-video-id="ZQE__v_2txs" data-reveal>
       <picture>
         <source srcset="video-poster.webp" type="image/webp">
         <img src="video-poster.jpg" alt="A fazenda dos Greene de dia, com a casa, o celeiro vermelho e Lee e Kenny perto da caminhonete" width="1600" height="900" loading="lazy" decoding="async">
@@ -373,43 +407,43 @@ footer a{color:#d6d1c4}
   <div class="wrap">
     <h2 class="sec">Cenas do Episódio 1</h2>
     <p class="sec-sub">Do jogo para o site: a casa da Clementine, a fazenda dos Greene, a farmácia em Macon e outros lugares do “Um Novo Dia”, os mesmos que você vai reencontrar com as vozes em PT-BR.</p>
-    <div class="scenes-grid">
-      <figure class="scene">
+    <div class="scenes-grid" data-stagger="70">
+      <figure class="scene" data-reveal>
         <picture>
           <source srcset="scene-bairro.webp" type="image/webp">
           <img src="scene-bairro.jpg" alt="Vista aérea da casa da Clementine e do bairro dela ao pôr do sol, no Episódio 1 de The Walking Dead" width="960" height="540" loading="lazy" decoding="async">
         </picture>
         <figcaption><b>A casa da Clementine</b><span>O bairro dela, visto de cima</span></figcaption>
       </figure>
-      <figure class="scene">
+      <figure class="scene" data-reveal>
         <picture>
           <source srcset="scene-lee-clem.webp" type="image/webp">
           <img src="scene-lee-clem.jpg" alt="Lee conversando com Clementine dentro da casa dela, no Episódio 1 de The Walking Dead" width="960" height="540" loading="lazy" decoding="async">
         </picture>
         <figcaption><b>Lee e Clementine</b><span>Dentro da casa dela</span></figcaption>
       </figure>
-      <figure class="scene">
+      <figure class="scene" data-reveal>
         <picture>
           <source srcset="scene-fazenda.webp" type="image/webp">
           <img src="scene-fazenda.jpg" alt="Katjaa, Duck, Kenny, Lee e Clementine em frente ao celeiro vermelho da fazenda dos Greene, no Episódio 1" width="960" height="540" loading="lazy" decoding="async">
         </picture>
         <figcaption><b>A fazenda dos Greene</b><span>Katjaa, Duck, Kenny, Lee e Clementine</span></figcaption>
       </figure>
-      <figure class="scene">
+      <figure class="scene" data-reveal>
         <picture>
           <source srcset="scene-duck-clem.webp" type="image/webp">
           <img src="scene-duck-clem.jpg" alt="Duck e Clementine ao lado da caminhonete, ao pôr do sol, na fazenda dos Greene" width="960" height="540" loading="lazy" decoding="async">
         </picture>
         <figcaption><b>Duck e Clementine</b><span>Na fazenda, ao pôr do sol</span></figcaption>
       </figure>
-      <figure class="scene">
+      <figure class="scene" data-reveal>
         <picture>
           <source srcset="scene-policial.webp" type="image/webp">
           <img src="scene-policial.jpg" alt="O policial dirigindo a viatura com Lee no banco de trás, no começo do Episódio 1 de The Walking Dead" width="960" height="540" loading="lazy" decoding="async">
         </picture>
         <figcaption><b>O policial e Lee</b><span>O começo do episódio</span></figcaption>
       </figure>
-      <figure class="scene">
+      <figure class="scene" data-reveal>
         <picture>
           <source srcset="scene-farmacia.webp" type="image/webp">
           <img src="scene-farmacia.jpg" alt="A fachada da farmácia em Macon à noite, com a placa vermelha de DRUGS e walkers na rua" width="960" height="540" loading="lazy" decoding="async">
@@ -426,7 +460,7 @@ footer a{color:#d6d1c4}
     <h2 class="sec">O que vem na demo</h2>
     <p class="sec-sub">O Episódio 1 (“Um Novo Dia”) inteiro dublado em PT-BR: 2.703 falas, 27 vozes, cada fala encaixada no tempo e no volume da original. O vídeo de lançamento mostra a dublagem em ação; o download sai em breve.</p>
     <div class="teaser">
-      <figure class="cover-frame">
+      <figure class="cover-frame" data-reveal>
         <picture>
           <source srcset="cover.webp" type="image/webp">
           <img src="cover.jpg" alt="Capa do TWD Dublagem BR: a fazenda dos Greene à noite, com o celeiro iluminado e o título THE WALKING DEAD - DUBLADO EM PT-BR" width="1600" height="900" decoding="async">
@@ -638,6 +672,94 @@ document.querySelectorAll('.video-frame').forEach(function(box){
     iframe.focus();
   });
 });
+(function(){
+  var d = document.documentElement, motion = d.classList.contains('motion');
+  var ready = function(){ d.classList.add('fonts-ready'); };
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ready);
+  setTimeout(ready, 1200);
+  if (!motion) return;
+
+  // revelação suave das mídias ao entrar na tela
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  document.querySelectorAll('[data-stagger]').forEach(function(group){
+    var step = +group.getAttribute('data-stagger') || 0;
+    group.querySelectorAll('[data-reveal]').forEach(function(el, i){ el.style.setProperty('--d', (i * step) + 'ms'); });
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('is-in'); });
+  }
+
+  // estatísticas contam ao aparecer
+  var group = document.querySelector('[data-count-group]');
+  if (group && 'IntersectionObserver' in window) {
+    var fmt = function(el, v){ var t = Math.round(v); return el.hasAttribute('data-int') ? t.toLocaleString('pt-BR') : String(t); };
+    var countIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        countIO.unobserve(e.target);
+        e.target.querySelectorAll('.stat-val').forEach(function(el, i){
+          var to = parseFloat(el.getAttribute('data-count')) || 0;
+          var dur = 1300 + i * 70, delay = 220 + i * 80;
+          setTimeout(function(){
+            var t0 = performance.now();
+            requestAnimationFrame(function f(now){
+              var t = Math.min(1, (now - t0) / dur);
+              el.textContent = fmt(el, to * (1 - Math.pow(1 - t, 3)));
+              if (t < 1) requestAnimationFrame(f);
+            });
+          }, delay);
+        });
+      });
+    }, { threshold: 0.4 });
+    countIO.observe(group);
+  }
+
+  // manifesto: as palavras acendem conforme o scroll
+  var st = document.querySelector('[data-manifesto]');
+  if (st) {
+    var i = 0;
+    var walk = function(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(n){
+        if (n.nodeType === 1) { walk(n); return; }
+        if (n.nodeType !== 3) return;
+        var frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(function(part){
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+          var s = document.createElement('span');
+          s.className = 'w'; s.textContent = part; s.style.setProperty('--i', i++);
+          frag.appendChild(s);
+        });
+        node.replaceChild(frag, n);
+      });
+    };
+    walk(st);
+    var words = st.querySelectorAll('.w'), N = words.length, last = -1, ticking = false;
+    if (N) {
+      words.forEach(function(w){ w.style.opacity = '0.15'; });
+      var update = function(){
+        ticking = false;
+        var r = st.getBoundingClientRect(), vh = window.innerHeight;
+        var p = Math.min(1, Math.max(0, (0.82 * vh - r.top) / (0.54 * vh + r.height)));
+        if (Math.abs(p - last) < 0.001) return;
+        last = p;
+        var soft = 2.5, x = p * (N + soft);
+        for (var k = 0; k < N; k++) {
+          var t = Math.min(1, Math.max(0, (x - k) / soft));
+          words[k].style.opacity = (0.15 + 0.85 * t).toFixed(3);
+        }
+      };
+      window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    }
+  }
+})();
 </script>
 </body>
 </html>
